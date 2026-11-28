@@ -14,6 +14,7 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - 3 Windows computers: **PC travail** (pilot computer, setup started 2026-11-28), **PC maison**, **PC portable**;
   plus a phone (Claude Code cloud). When the owner works from PC maison or PC portable and it is not set up yet,
   remind him to install it (same steps as PC travail, see [ROADMAP](../ROADMAP.md) section C).
+- PC maison = Windows hostname **SetupGame** (appears in vault commit messages); fully set up and tested 2026-11-28.
 - PC maison: GitHub CLI `gh` installed and signed in to the account Miarbad404 (owner, 2026-11-28).
 
 ## How we work
@@ -23,6 +24,8 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - Daily notes: [sessions/](../sessions/), template in [templates/daily-note.md](../templates/daily-note.md).
 
 ## Pitfalls (verified)
+- Windows: a program installed while terminals are open (git, gh) is invisible until ALL terminal windows are
+  closed; restart Claude Code from a new window (2026-11-28).
 - Windows Python: install with the Python install manager (`py install default`); `python`/`python3` work only
   once the "Python (default)" app execution aliases are re-enabled (Store stubs intercept them) (2026-11-28).
 - Vault folder on every PC: `C:\NekoWoof\nekowoof-brand` (not Documents/OneDrive; user names differ) (2026-11-28).
