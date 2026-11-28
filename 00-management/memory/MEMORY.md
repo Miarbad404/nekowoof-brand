@@ -10,6 +10,11 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - Validates by explicit words only; "ok" on a list means the list, not other open questions.
 - Owner merges every pull request himself.
 
+## Owner's devices (2026-11-28)
+- 3 Windows computers: **PC travail** (pilot computer, setup started 2026-11-28), **PC maison**, **PC portable**;
+  plus a phone (Claude Code cloud). When the owner works from PC maison or PC portable and it is not set up yet,
+  remind him to install it (same steps as PC travail, see [ROADMAP](../ROADMAP.md) section C).
+
 ## How we work
 - Repository = Obsidian vault; official version = GitHub `main`. Categories A / B: see [CLAUDE.md](../../CLAUDE.md).
 - Procedures (Jobs) are notes in the vault; skills in `.claude/skills/` only trigger them: see the Jobs index in

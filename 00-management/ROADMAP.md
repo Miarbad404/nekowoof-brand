@@ -25,10 +25,10 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 
 | Step | Who | Status |
 |---|---|---|
-| PR "Préparation du coffre Obsidian" (CLAUDE.md protocol, MEMORY.md, daily notes, master-note links, skills, hooks, check script, Obsidian settings) | Claude | Prepared, merge PENDING (owner) |
-| Pilot on computer 1: Git, GitHub Desktop, Obsidian, Obsidian Git (auto-sync off until checks pass), Python, Claude Code | Owner + Claude | PENDING |
-| Tests on computer 1: knowledge access, sync, resume, memory, protection of decisions and secrets | Owner + Claude | PENDING |
-| Computers 2 and 3, phone (Claude Code cloud) | Owner + Claude | FUTURE |
+| PR "Préparation du coffre Obsidian" (CLAUDE.md protocol, MEMORY.md, daily notes, master-note links, skills, hooks, check script, Obsidian settings) | Claude | COMPLETED (PR #4 merged 2026-11-28; check script and hooks tested in the cloud; the 4 skills load in cloud sessions) |
+| Pilot on **PC travail** (Windows): Git, GitHub Desktop, Obsidian, Obsidian Git (auto-sync off until checks pass), Python, Claude Code | Owner + Claude | PENDING |
+| Tests on PC travail: knowledge access, sync, resume, memory, protection of decisions and secrets | Owner + Claude | PENDING |
+| PC maison and PC portable (Windows), phone (Claude Code cloud) — remind the owner when he works from them | Owner + Claude | FUTURE |
 
 ## Next work (Claude)
 
