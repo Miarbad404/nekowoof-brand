@@ -23,6 +23,10 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - Daily notes: [sessions/](../sessions/), template in [templates/daily-note.md](../templates/daily-note.md).
 
 ## Pitfalls (verified)
+- Windows Python: install with the Python install manager (`py install default`); `python`/`python3` work only
+  once the "Python (default)" app execution aliases are re-enabled (Store stubs intercept them) (2026-11-28).
+- Vault folder on every PC: `C:\NekoWoof\nekowoof-brand` (not Documents/OneDrive; user names differ) (2026-11-28).
+- Obsidian Git default commit message is "vault backup: {{date}}" — manual syncs look like automatic ones (2026-11-28).
 - Windows: after installing Git, close and reopen PowerShell, otherwise `git` is not found (2026-11-28).
 - Git for Windows choices used on PC travail: default branch `main`, editor Notepad (not Vim), PATH "recommended",
   bundled OpenSSH, pull = Merge, Git Credential Manager (2026-11-28).
