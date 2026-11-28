@@ -1,7 +1,7 @@
 # Originals — prompt book (72 artworks)
 
 Status: **PROPOSED** (2026-11-28). Breeds per group follow `02-offer/ORIGINALS-PLAN.md`. Codes are provisional until
-the artwork is approved and registered (`../REGISTRY.md`). If the owner chooses volume option A, colour variants
+the artwork is approved and registered (`../REGISTRY.md`). Volume option A is VALIDATED (owner, 2026-11-28): about 30 colour variants
 are added at the end of each group with the next free numbers.
 
 Prompt = **subject line** + **group block** + universal rules (`README.md`). Ratio 4:5, 2–4 tries each.

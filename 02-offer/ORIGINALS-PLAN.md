@@ -1,6 +1,6 @@
 # NekoWoof Originals — catalogue plan
 
-Status: **PROPOSED** (2026-11-28; moved from the old repository `docs/ORIGINALS-PLAN.md`). Volume option (A / B / C below) to be chosen by the owner.
+Status: **PROPOSED** (2026-11-28; moved from the old repository `docs/ORIGINALS-PLAN.md`). Volume: **option A VALIDATED** (owner, 2026-11-28: "Je valide l'option A").
 Nothing here is published: collections that are not validated stay hidden on the store.
 
 ## Principles
@@ -54,11 +54,11 @@ Beagle, Pug, Corgi, Cavalier, Maine Coon, Ragdoll, domestic tabby 3; Dachshund, 
 Persian, Siamese, British Shorthair, Exotic, Siberian, Sphynx, Devon Rex, black cat, orange tabby 2; the others 1.
 The Bulldog (AKC no. 10) is not yet included.
 
-## Volume options (owner to choose)
+## Volume options (option A VALIDATED 2026-11-28)
 
 | Option | Content | Artworks |
 |---|---|---|
-| A (recommended) | The 72 above + about 30 colour variants of the most popular breeds (e.g. Labrador black / yellow / chocolate, French Bulldog fawn / brindle / cream, Golden light / dark, Dachshund red / black-and-tan, German Shepherd classic / black, Maine Coon and tabby brown / grey, Ragdoll seal / blue point) | ~100 |
+| **A (VALIDATED)** | The 72 above + about 30 colour variants of the most popular breeds (e.g. Labrador black / yellow / chocolate, French Bulldog fawn / brindle / cream, Golden light / dark, Dachshund red / black-and-tan, German Shepherd classic / black, Maine Coon and tabby brown / grey, Ragdoll seal / blue point) | ~100 |
 | B | Every breed 2–3 times in every group | 864–1,296 (months of work, not recommended) |
 | C | Two colours per breed only in the 2–3 launch collections | in between |
 

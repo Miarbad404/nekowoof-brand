@@ -95,7 +95,9 @@ Rules
 - **PROPOSED** — 2026-11-28: Originals catalogue plan (`02-offer/ORIGINALS-PLAN.md`): 7 collections in 12 groups,
   72 artworks over 36 breeds, codes `NW-OR-<group>-<nnnn>`, one breed at most once per collection, colour variants
   for popular breeds.
-- **PENDING** — Originals volume: option A (~100 artworks), B (864+) or C (in between). Owner's choice.
+- **VALIDATED — 2026-11-28 (owner)**: "Je valide l'option A". Originals volume = option A: the 72 planned artworks
+  plus about 30 colour variants of the most popular breeds, ~100 artworks (`02-offer/ORIGINALS-PLAN.md`). Options B
+  and C are not pursued.
 - **VALIDATED** — Two universes: **Custom Creations** (from the customer's pet photo) and **NekoWoof Originals** (our
   own artworks, no photo). Browsing axes: by product; by style (Custom) or by collection (Originals); by breed.
 - **VALIDATED** — Product families at launch: Portraits & Wall Art (Fine Art Prints, Framed Art, Gallery Canvas,

@@ -1,6 +1,6 @@
 # Roadmap
 
-Updated 2026-11-28 (afternoon). Statuses: VALIDATED · PROPOSED · PENDING · FUTURE · BLOCKED · COMPLETED.
+Updated 2026-11-28 (evening). Statuses: VALIDATED · PROPOSED · PENDING · FUTURE · BLOCKED · COMPLETED.
 
 ## A. Build this repository (phase by phase, owner validates each phase)
 
@@ -44,7 +44,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | Create the empty private repository `Miarbad404/nekowoof-brand` | Owner | COMPLETED (2026-11-28) |
 | Old repository: merge PR #4 (`site-spec` → `main`), delete branches `dev` and `docs/suppliers`, then archive it (Settings → Archive) | Owner | PENDING |
 | Change the test store password; reserve @nekowoof on Instagram and TikTok | Owner | PENDING |
-| Choose the Originals volume option (A ~100, B 864+, C in between) | Owner | PENDING |
+| Choose the Originals volume option | Owner | COMPLETED 2026-11-28 — option A (~100 artworks) VALIDATED |
 | Ask Higgsfield support (7-day window renewal, refundable offer), then buy Plus | Owner | PENDING |
 | 7-day production plan (test, Originals, site images, events, social bank) | Owner + Claude | FUTURE |
 | Put the new logo and favicon on the Dwell draft | Claude (needs Chrome on the owner's computer) | PENDING |
