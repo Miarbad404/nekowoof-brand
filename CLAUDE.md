@@ -30,7 +30,8 @@ tell the owner what is synced (A) and what waits in a pull request (B).
 updates, typo/link/format fixes, new ideas or PROPOSED entries, a decision the owner has just validated explicitly
 (written "VALIDATED — date (owner)" with his words), prompt drafts, production notes, artwork registry.
 **B — sensitive: separate branch + pull request, the owner merges.** `CLAUDE.md`, `.claude/` (skills, hooks,
-settings), `tools/`, `.gitignore`, `.gitattributes`, `.obsidian/`; changing or removing a VALIDATED decision;
+settings), `tools/`, `.gitignore`, `.gitattributes`, `.obsidian/` (when Claude edits it; settings the owner changes
+in Obsidian itself sync normally); changing or removing a VALIDATED decision;
 `08-legal/`, policies, prices, customer promises; deleting, moving or renaming files; anything about money, the live
 store or suppliers.
 - Local: never make B changes in the vault Obsidian has open. Use a separate worktree:
