@@ -53,6 +53,8 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - Obsidian Git on mobile is unstable (author's warning): the phone works through Claude Code cloud (2026-11-28).
 - Status documents copied elsewhere go stale within minutes (ROADMAP after PR #3): compute state from Git/GitHub,
   do not copy it (2026-11-28).
+- Claude on Windows: backslashes in Bash heredocs get collapsed; write Python helpers to a file (Write tool) and
+  build Windows paths with `chr(92)` (2026-11-28).
 - `autoMemoryDirectory` is accepted only in user/local settings with an absolute path; test before relying on it.
 
 ## Lessons
