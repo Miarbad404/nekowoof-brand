@@ -6,8 +6,8 @@ Updated 2026-11-28. Statuses: VALIDATED · PROPOSED · PENDING · FUTURE · BLOC
 
 | Phase | Content | Status |
 |---|---|---|
-| 0 | Structure: folders, README per area, rules (`CLAUDE.md`), migration map | COMPLETED (local), push PENDING |
-| 1 | Steering: decision register regrouped by area, roadmap | PENDING |
+| 0 | Structure: folders, README per area, rules (`CLAUDE.md`), migration map | COMPLETED (PR #1 merged 2026-11-28) |
+| 1 | Steering: decision register regrouped by area, roadmap | COMPLETED on a work branch, owner review and merge PENDING |
 | 2 | **Creation first** (owner, 2026-11-28): tools comparison, workflow, prompt books for the 7-day production, registry rules, site images — plus what it needs from other areas: `01-brand/VISUAL-CHARTER.md` and `02-offer/ORIGINALS-PLAN.md` | PENDING |
 | 3 | Brand: platform, visual identity, logo, fonts, references | PENDING |
 | 4 | Offer: universes, families, styles, pricing placeholder (Originals plan already done in phase 2) | PENDING |
@@ -25,6 +25,7 @@ Folder numbers stay the same (one folder per area); only the order of the phases
 | Step | Owner | Status |
 |---|---|---|
 | Create the empty private repository `Miarbad404/nekowoof-brand` | Owner | COMPLETED (2026-11-28) |
+| Old repository: merge PR #4 (`site-spec` → `main`), then delete branches `dev` and `docs/suppliers` | Owner | PENDING |
 | Change the test store password; reserve @nekowoof on Instagram and TikTok | Owner | PENDING |
 | Choose the Originals volume option (A ~100, B 864+, C in between) | Owner | PENDING |
 | Ask Higgsfield support (7-day window renewal, refundable offer), then buy Plus | Owner | PENDING |
