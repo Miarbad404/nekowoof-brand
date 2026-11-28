@@ -1,13 +1,13 @@
 # Image tools
 
-Status: **PROPOSED** (2026-11-28). Nothing bought. The owner decides and pays; Claude never buys credits.
+Status: **PROPOSED** (2026-11-28), except the Higgsfield Plus annual choice (VALIDATED 2026-11-28). Nothing bought yet. The owner decides and pays; Claude never buys credits.
 Source: old repository `docs/ROADMAP.md` (session of 2026-11-28 morning) and `docs/DECISIONS.md`.
 
 ## Proposed choice
 
 | Use | Tool | Status |
 |---|---|---|
-| Originals artworks, store images, collection covers, event and social visuals | **Higgsfield Plus** (web app higgsfield.ai) | PROPOSED |
+| Originals artworks, store images, collection covers, event and social visuals | **Higgsfield Plus, annual** (web app higgsfield.ai) | VALIDATED 2026-11-28 (owner) — not bought yet |
 | Customer portraits (Custom Creations) | The model that wins the comparison test, through **its own paid API** (OpenAI or Google), which does not train on API data by default | PENDING (after the test) |
 | Upscaling print masters | Higgsfield upscale, paid in credits (from 2 per image): ByteDance (up to 4K) or Topaz (by factor); no Topaz Generative for final artworks. One upscaled master per validated artwork (~100 Originals); every product version is derived from it without credits. No upscaling on days 1–6 (keeps the refund possible); test ByteDance and Topaz on one image first | PROPOSED (2026-11-28) |
 
@@ -17,7 +17,8 @@ Photos of the owner's and friends' pets may be used for the Day 1 test only with
 
 ## Higgsfield Plus — facts recorded on 2026-11-28 (owner's regional pricing)
 
-Re-check every figure at checkout: prices and offers change.
+Re-check every figure at checkout: prices and offers change. Prices re-checked on the plans page on 2026-11-28:
+unchanged. Ultra and Business plans set aside (same 7-day window, or unlimited only for video).
 
 | Item | Recorded value |
 |---|---|
@@ -33,8 +34,9 @@ Open questions for Higgsfield support (owner, PENDING):
 1. Is the 7-day unlimited window one-time, or renewed each month?
 2. Is the Black Friday annual offer refundable under the same 7-day rule?
 
-Buying rule (PROPOSED): annual only if refundable and $300 is confirmed at checkout, otherwise monthly; turn off
-auto-renewal; send Claude the purchase date (the refund deadline is day 6 at the latest).
+Buying choice (VALIDATED 2026-11-28, owner): Plus annual, $300 (Black Friday). At checkout: confirm $300, turn off
+auto-renewal; send Claude the purchase date (the refund deadline is day 6 at the latest); production starts the
+same day.
 
 ## Comparison candidates
 

@@ -144,10 +144,11 @@ Rules
   factor; no Topaz Generative for final artworks). One upscaled master per validated artwork, product versions derived
   from it without credits; no upscaling on days 1–6; test ByteDance and Topaz on one image first
   ([04-creation/TOOLS.md](../04-creation/TOOLS.md)).
-- **PROPOSED** — 2026-11-28: image tool **Higgsfield Plus** for Originals, store images and social content (annual
-  Black Friday price only if refundable and confirmed at checkout, otherwise monthly). First 7 days: comparison test,
-  then mass generation with unlimited models only (no credits, keeps the refund possible). Checked facts and
-  candidates: [04-creation/TOOLS.md](../04-creation/TOOLS.md).
+- **VALIDATED** — 2026-11-28 (owner): "rappelle-moi d'ici 4h à acheter higgsfield offre plus annuel" and "dés qu'on
+  achete on travail sur sa". Image tool **Higgsfield Plus, annual** ($300, Black Friday offer) for Originals, store
+  images and social content; production starts as soon as it is bought. Not bought yet. Ultra and Business plans
+  set aside (same 7-day window, or unlimited only for video). First 7 days: comparison test, then mass generation
+  with unlimited models only (no credits). Facts: [04-creation/TOOLS.md](../04-creation/TOOLS.md).
 - **PENDING** — AI image model per style, chosen after the comparison test.
 
 ## 05. Suppliers

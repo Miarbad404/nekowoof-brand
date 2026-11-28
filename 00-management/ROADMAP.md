@@ -33,7 +33,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 
 ## Next work (Claude)
 
-1. Prepare the 7-day production with the owner once Higgsfield is bought ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)).
+1. Start the 7-day production on the day Higgsfield Plus annual is bought ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)).
 2. Dwell draft: logo, favicon, Shop by Breed tab, new images ([03-store/THEME-LOG.md](../03-store/THEME-LOG.md)).
 3. Translate the supplier documents to English when `05-suppliers/COMPARISON.md` is written.
 
@@ -47,7 +47,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | Before the Higgsfield purchase: 5 pet photos for the Day 1 test, with their owners' consent (including sending them to Higgsfield) | Owner | PENDING |
 | Before the Higgsfield purchase: create the cloud folders `NekoWoof-Art/` ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)) | Owner | PENDING |
 | Choose the Originals volume option | Owner | COMPLETED 2026-11-28 — option A (~100 artworks) VALIDATED |
-| Ask Higgsfield support (7-day window renewal, refundable offer), then buy Plus | Owner | PENDING |
+| Buy Higgsfield Plus annual ($300, Black Friday) — VALIDATED 2026-11-28; support questions (window renewal, refund) still open | Owner | PENDING (not bought yet) |
 | 7-day production plan (test, Originals, site images, events, social bank) | Owner + Claude | FUTURE |
 | Put the new logo and favicon on the Dwell draft | Claude (needs Chrome on the owner's computer) | PENDING |
 | Add the Shop by Breed tab to the Dwell menu (once breed pages have artworks) | Claude (needs Chrome) | PENDING |
