@@ -1,7 +1,9 @@
 # Artwork and image registry — rules
 
-Status: **PROPOSED** (2026-11-28). The registry itself is a spreadsheet in the cloud folder ([WORKFLOW.md](WORKFLOW.md)), not in
-Git. This file defines its columns and checks. Codes come from [02-offer/ORIGINALS-PLAN.md](../02-offer/ORIGINALS-PLAN.md).
+Status: **PROPOSED** (2026-11-28). The registry itself becomes a CSV file in this repository, `04-creation/registry.csv`
+(PROPOSED 2026-11-28, not created until the owner validates), filled by Claude Code, with the columns below and only
+the paths of the files in the Drive folder `Nekowoof-art` ([WORKFLOW.md](WORKFLOW.md)), never the images. This file
+defines its columns and checks. Codes come from [02-offer/ORIGINALS-PLAN.md](../02-offer/ORIGINALS-PLAN.md).
 
 Related: [VISUAL-CHARTER](../01-brand/VISUAL-CHARTER.md) (rules 6–7, registry and duplicates), [site-images registry](site-images/README.md).
 
@@ -31,7 +33,7 @@ Numbers are never reused, even after an artwork is withdrawn.
 | native size, processing | e.g. 2048 × 2560, `upscaled ×2` |
 | sha256 | of the master file |
 | supports | which supports suit it (print, framed, canvas, mug, cushion, case, digital) |
-| file locations | cloud paths of master, web, social, support versions |
+| file locations | Drive paths (inside `Nekowoof-art/`) of master, web, social, support versions |
 | status | DRAFT · APPROVED · ON STORE · WITHDRAWN |
 
 ## Sheet 2 — Site images

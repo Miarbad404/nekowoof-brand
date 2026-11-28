@@ -16,6 +16,8 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
   remind him to install it (same steps as PC travail, see [ROADMAP](../ROADMAP.md) section C).
 - PC maison = Windows hostname **SetupGame** (appears in vault commit messages); fully set up and tested 2026-11-28.
 - PC maison: GitHub CLI `gh` installed and signed in to the account Miarbad404 (owner, 2026-11-28).
+- Images folder: Google Drive of proxavollc@gmail.com, `Nekowoof-art`; on PC maison `G:\Mon Drive\Nekowoof-art`
+  (on another PC the drive letter may change). Layout: [WORKFLOW](../../04-creation/WORKFLOW.md) (2026-11-28).
 
 ## How we work
 - Chat advises, Claude Code writes (owner, 2026-11-28): chats in "NekoWoof — Atelier" never write to the repository;

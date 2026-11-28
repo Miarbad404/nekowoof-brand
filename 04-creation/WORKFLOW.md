@@ -8,7 +8,7 @@ Related: [VISUAL-CHARTER](../01-brand/VISUAL-CHARTER.md) (image rules), [ORIGINA
 
 | Day | Work | Who | Rule |
 |---|---|---|---|
-| 0 | Buy the plan, turn off auto-renewal, send the purchase date; create the cloud folders (below) | Owner | Refund deadline = day 6 |
+| 0 | Buy the plan, turn off auto-renewal, send the purchase date; cloud folders already created (2026-11-28, below) | Owner | Refund deadline = day 6 |
 | 1 | Comparison test: 5 pets × 4 styles × 3 models ([prompts/DAY-1-TEST.md](prompts/DAY-1-TEST.md)); choose one model per style ([TOOLS.md](TOOLS.md)) | Owner + Claude | Only unlimited models, zero credits |
 | 2–3 | Originals: 72 artworks ([prompts/ORIGINALS.md](prompts/ORIGINALS.md)), 2–4 tries each, keep the best | Owner | One breed at most once per collection |
 | 4 | Store images: hero, universe cards, page banners, styles, breed portraits ([prompts/SITE-IMAGES.md](prompts/SITE-IMAGES.md)) | Owner | Desktop and mobile composed separately |
@@ -45,17 +45,23 @@ Related: [VISUAL-CHARTER](../01-brand/VISUAL-CHARTER.md) (image rules), [ORIGINA
 
 ## Cloud folders (outside Git)
 
+Storage (VALIDATED 2026-11-28, owner): the Google Drive of the company account proxavollc@gmail.com, folder
+`Nekowoof-art`. On PC maison: `G:\Mon Drive\Nekowoof-art` (Google Drive for desktop, "Stream" mode, folder available offline);
+on another computer the drive letter may differ. Subfolders created on 2026-11-28.
+
 ```
-NekoWoof-Art/
+Nekowoof-art/
   00-test/            Day 1 comparison outputs
   01-originals/<GROUP>/<code>/   raw/, master/, supports/, web/, social/
   02-site-images/<slot>/         raw/, master/, web/
   03-events/<event>/
   04-social-bank/
+  05-suppliers/<supplier>/       supplier photo kits and references (e.g. prodigi/)
   rejected/           deleted after 30 days
-  REGISTRY            the registry spreadsheet (REGISTRY.md)
 ```
 
-A second backup copy is kept elsewhere (another cloud or a disk). Only web-size site images go into Git
+Registry: PROPOSED (2026-11-28) as a CSV file in this repository, `04-creation/registry.csv`, holding only Drive paths
+(not created until the owner validates; rules in [REGISTRY.md](REGISTRY.md)). Backup: a weekly copy of the Drive
+folder on an external disk (PROPOSED 2026-11-28). Images never go into Git, except the small web images of the site. Only web-size site images go into Git
 ([site-images/](site-images/README.md)). Customer photos never go into these folders; they have their own private storage
 ([06-operations/CUSTOMER-PHOTOS.md](../06-operations/CUSTOMER-PHOTOS.md)).

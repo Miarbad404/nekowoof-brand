@@ -45,7 +45,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | Old repository: merge PR #4 (`site-spec` → `main`), delete branches `dev` and `docs/suppliers`, then archive it (Settings → Archive) | Owner | PENDING |
 | Change the test store password; reserve @nekowoof on Instagram and TikTok | Owner | PENDING |
 | Before the Higgsfield purchase: 5 pet photos for the Day 1 test, with their owners' consent (including sending them to Higgsfield) | Owner | PENDING |
-| Before the Higgsfield purchase: create the cloud folders `NekoWoof-Art/` ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)) | Owner | PENDING |
+| Before the Higgsfield purchase: create the cloud folders `Nekowoof-art/` ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)) | Owner + Claude | COMPLETED 2026-11-28 — folder created by the owner in the Drive of proxavollc@gmail.com; 7 subfolders created by Claude; tested: listed in `G:\Mon Drive\Nekowoof-art` |
 | Choose the Originals volume option | Owner | COMPLETED 2026-11-28 — option A (~100 artworks) VALIDATED |
 | Buy Higgsfield Plus annual ($300, Black Friday) — VALIDATED 2026-11-28; support questions (window renewal, refund) still open | Owner | PENDING (not bought yet) |
 | 7-day production plan (test, Originals, site images, events, social bank) | Owner + Claude | FUTURE |
