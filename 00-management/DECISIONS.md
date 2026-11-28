@@ -140,6 +140,10 @@ Rules
 
 ## 04. Creation
 
+- **PROPOSED** — 2026-11-28: upscaling with Higgsfield (credits, from 2 per image; ByteDance up to 4K or Topaz by
+  factor; no Topaz Generative for final artworks). One upscaled master per validated artwork, product versions derived
+  from it without credits; no upscaling on days 1–6; test ByteDance and Topaz on one image first
+  ([04-creation/TOOLS.md](../04-creation/TOOLS.md)).
 - **PROPOSED** — 2026-11-28: image tool **Higgsfield Plus** for Originals, store images and social content (annual
   Black Friday price only if refundable and confirmed at checkout, otherwise monthly). First 7 days: comparison test,
   then mass generation with unlimited models only (no credits, keeps the refund possible). Checked facts and
@@ -174,6 +178,10 @@ Rules
 
 ## 07. Marketing
 
+- **PROPOSED** — 2026-11-28: free scheduling with Meta Business Suite (up to 75 days, Stories included) and TikTok
+  Studio (10 days, videos only); one post a day prepared in batches and approved by the owner; slideshow videos first,
+  mockups only with the validated supplier's real frames, AI animations later; caption recipe in 4 parts
+  ([07-marketing/SOCIAL-MEDIA.md](../07-marketing/SOCIAL-MEDIA.md)).
 - **FUTURE** — 2026-11-28 (owner): Instagram and TikTok posting automated with Grok bots, after the store is live.
   Until then: reserve @nekowoof on both, profile picture [01-brand/logo/social-avatar-green.svg](../01-brand/logo/social-avatar-green.svg), no posting before
   the store has products. Rules to keep when automating: official posting APIs only (Instagram Graph API with a

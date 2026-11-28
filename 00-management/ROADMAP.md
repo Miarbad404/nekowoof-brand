@@ -28,7 +28,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | PR "Préparation du coffre Obsidian" (CLAUDE.md protocol, MEMORY.md, daily notes, master-note links, skills, hooks, check script, Obsidian settings) | Claude | COMPLETED (PR #4 merged 2026-11-28; check script and hooks tested in the cloud; the 4 skills load in cloud sessions) |
 | **PC travail** (Windows): Git done (2.56.1). Next: GitHub Desktop, clone to `C:\NekoWoof\nekowoof-brand`, Obsidian (Git plugin and settings arrive with the vault), Python (install manager + aliases), Claude Code update, `gh` | Owner + Claude | PENDING — remind the owner |
 | **PC maison** (Windows, hostname SetupGame) | Owner + Claude | COMPLETED 2026-11-28 — tested: Git, GitHub Desktop, clone `C:\NekoWoof\nekowoof-brand`, Obsidian links and daily notes, manual then automatic sync (every 10 min, commit `a699e17`), merge without overwrite (commit `b0fa4cf`), Python, Claude Code 2.1.332, resume (`/nw-resume` auto-selected, start hook), protection of B files (hook), end-of-turn check (broken link), memory written in the vault and synced, `gh` CLI |
-| New Claude project "NekoWoof — Atelier" = advice only (no documents; reads the repository, never writes; ends with "À enregistrer dans Claude Code"). Owner pastes the advice-only instructions | Owner | PENDING |
+| New Claude project "NekoWoof — Atelier" = advice only (no documents; reads the repository, never writes; ends with "À enregistrer dans Claude Code"). Owner pastes the advice-only instructions | Owner | COMPLETED 2026-11-28 — project created with the advice-only instructions (owner); tested: its "À enregistrer dans Claude Code" block was applied here |
 | PC portable (Windows), phone (Claude Code cloud) — remind the owner when he works from them | Owner + Claude | FUTURE |
 
 ## Next work (Claude)
@@ -44,6 +44,8 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | Create the empty private repository `Miarbad404/nekowoof-brand` | Owner | COMPLETED (2026-11-28) |
 | Old repository: merge PR #4 (`site-spec` → `main`), delete branches `dev` and `docs/suppliers`, then archive it (Settings → Archive) | Owner | PENDING |
 | Change the test store password; reserve @nekowoof on Instagram and TikTok | Owner | PENDING |
+| Before the Higgsfield purchase: 5 pet photos for the Day 1 test, with their owners' consent (including sending them to Higgsfield) | Owner | PENDING |
+| Before the Higgsfield purchase: create the cloud folders `NekoWoof-Art/` ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)) | Owner | PENDING |
 | Choose the Originals volume option | Owner | COMPLETED 2026-11-28 — option A (~100 artworks) VALIDATED |
 | Ask Higgsfield support (7-day window renewal, refundable offer), then buy Plus | Owner | PENDING |
 | 7-day production plan (test, Originals, site images, events, social bank) | Owner + Claude | FUTURE |

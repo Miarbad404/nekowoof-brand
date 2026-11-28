@@ -9,7 +9,7 @@ Source: old repository `docs/ROADMAP.md` (session of 2026-11-28 morning) and `do
 |---|---|---|
 | Originals artworks, store images, collection covers, event and social visuals | **Higgsfield Plus** (web app higgsfield.ai) | PROPOSED |
 | Customer portraits (Custom Creations) | The model that wins the comparison test, through **its own paid API** (OpenAI or Google), which does not train on API data by default | PENDING (after the test) |
-| Upscaling print masters | To choose during the 7 days (Higgsfield upscaler or a dedicated tool) | PENDING |
+| Upscaling print masters | Higgsfield upscale, paid in credits (from 2 per image): ByteDance (up to 4K) or Topaz (by factor); no Topaz Generative for final artworks. One upscaled master per validated artwork (~100 Originals); every product version is derived from it without credits. No upscaling on days 1–6 (keeps the refund possible); test ByteDance and Topaz on one image first | PROPOSED (2026-11-28) |
 
 **Customer photos never go through Higgsfield**: it trains on user content by default, and no-training is offered
 on Enterprise only. [VALIDATED rule, [00-management/DECISIONS.md](../00-management/DECISIONS.md) §06]
