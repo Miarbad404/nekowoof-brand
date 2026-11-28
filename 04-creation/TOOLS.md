@@ -34,8 +34,8 @@ Open questions for Higgsfield support (owner, PENDING):
 1. Is the 7-day unlimited window one-time, or renewed each month?
 2. Is the Black Friday annual offer refundable under the same 7-day rule?
 
-Buying choice (VALIDATED 2026-11-28, owner): Plus annual, $300 (Black Friday). At checkout: confirm $300, turn off
-auto-renewal; send Claude the purchase date (the refund deadline is day 6 at the latest); production starts the
+Buying choice (VALIDATED 2026-11-28, owner): Plus annual, $300 (Black Friday). Paid with the Proxavo LLC Wise card (invoice in the
+company name). At checkout: confirm $300, turn off auto-renewal; send Claude the purchase date (the refund deadline is day 6 at the latest); production starts the
 same day.
 
 ## Comparison candidates

@@ -44,6 +44,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | Create the empty private repository `Miarbad404/nekowoof-brand` | Owner | COMPLETED (2026-11-28) |
 | Old repository: merge PR #4 (`site-spec` → `main`), delete branches `dev` and `docs/suppliers`, then archive it (Settings → Archive) | Owner | PENDING |
 | Change the test store password; reserve @nekowoof on Instagram and TikTok | Owner | PENDING |
+| Update the expense spreadsheet "Dépenses DropShip" (Wise instead of Mercury in "Payé avec", Encaissements sheet, the 3 lines "à vérifier", dates of the Shopify and Wise lines, Higgsfield line after the purchase) | Owner | PENDING |
 | Before the Higgsfield purchase: 5 pet photos for the Day 1 test, with their owners' consent (including sending them to Higgsfield) | Owner | PENDING |
 | Before the Higgsfield purchase: create the cloud folders `Nekowoof-art/` ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)) | Owner + Claude | COMPLETED 2026-11-28 — folder created by the owner in the Drive of proxavollc@gmail.com; 7 subfolders created by Claude; tested: listed in `G:\Mon Drive\Nekowoof-art` |
 | Choose the Originals volume option | Owner | COMPLETED 2026-11-28 — option A (~100 artworks) VALIDATED |
