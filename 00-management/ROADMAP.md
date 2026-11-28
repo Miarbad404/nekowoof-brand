@@ -30,4 +30,5 @@ Folder numbers stay the same (one folder per area); only the order of the phases
 | Ask Higgsfield support (7-day window renewal, refundable offer), then buy Plus | Owner | PENDING |
 | 7-day production plan (test, Originals, site images, events, social bank) | Owner + Claude | FUTURE |
 | Put the new logo and favicon on the Dwell draft | Claude (needs Chrome on the owner's computer) | PENDING |
+| Add the Shop by Breed tab to the Dwell menu (once breed pages have artworks) | Claude (needs Chrome) | PENDING |
 | Supplier validation → prices and product specifications | Owner + suppliers work | PENDING |
