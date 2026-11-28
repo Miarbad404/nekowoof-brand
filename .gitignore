@@ -1,0 +1,22 @@
+# Secrets — never committed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Customer files, print masters and production files never enter Git
+customer-uploads/
+customer-photos/
+masters/
+production/
+
+# Tool outputs
+output/
+__pycache__/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
