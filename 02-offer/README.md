@@ -1,11 +1,11 @@
 # 02-offer — What we sell
 
-Status: **being filled** (see `00-management/ROADMAP.md`).
-Who decides: Owner decides the catalogue and prices.
+Status: **filled 2026-11-28** (migration). Who decides: Owner decides the catalogue and prices.
 
-## Planned content
+| File | Content |
+|---|---|
+| `OFFER.md` | Two universes, product families, purchase options, what a Custom order collects |
+| `STYLES.md` | Custom Creations styles (launch and future) |
+| `ORIGINALS-PLAN.md` | Originals collections, breeds, volume options, codes, anti-duplicate rules (PROPOSED) |
 
-- `OFFER.md` — the two universes, product families, purchase options (Digital / Physical / both).
-- `STYLES.md` — Custom Creations styles (launch and future).
-- `ORIGINALS-PLAN.md` — collections, breeds, codes, anti-duplicate rules.
-- `PRICING.md` — prices and margins (only after supplier validation).
+`PRICING.md` is created only after supplier validation.

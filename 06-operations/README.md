@@ -1,11 +1,12 @@
 # 06-operations — After the order
 
-Status: **being filled** (see `00-management/ROADMAP.md`).
-Who decides: Owner decides rules (revisions, refunds); Claude designs the flows.
+Status: **filled 2026-11-28** (migration). Who decides: Owner decides rules (revisions, refunds, retention); Claude
+designs the flows. Manual with checklists at launch, automated later.
 
-## Planned content
-
-- `ORDER-FLOWS.md` — Originals and Custom Creations, digital and physical.
-- `PROOF-AND-APPROVAL.md` — proofs, revisions, approval lock, reminders.
-- `CUSTOMER-PHOTOS.md` — upload, private storage, retention, deletion.
-- `DIGITAL-DELIVERY.md` and `SUPPORT.md` — downloads, FAQ, returns, customer service.
+| File | Content |
+|---|---|
+| `ORDER-FLOWS.md` | Custom ordering method (PENDING), flows after payment, statuses, guards against early production |
+| `PROOF-AND-APPROVAL.md` | Proof, explicit approval, reminders, open points |
+| `CUSTOMER-PHOTOS.md` | Photo privacy rules, upload options D1, storage and retention D2, mobile points |
+| `DIGITAL-DELIVERY.md` | Downloads for Originals and Custom |
+| `SUPPORT.md` | FAQ topics and support channel |

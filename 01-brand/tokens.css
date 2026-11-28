@@ -1,0 +1,33 @@
+/*
+ * NekoWoof design tokens.
+ * Palette VALIDATED by the owner on 2026-11-27 (bright, trust-oriented palette checked against the site photos),
+ * replacing the earlier ivory / olive / antique-gold palette. Same values as the Dwell draft theme palette.
+ * Fonts: VALIDATED families; in the Shopify font library "Cormorant" replaces Cormorant Garamond for headings.
+ * Contrast must be checked (WCAG AA) before using a color on text.
+ */
+:root {
+  /* Neutrals */
+  --nw-background: #FAF8F5;   /* page background (warm white) */
+  --nw-text: #222A30;         /* body text, headings (blue-charcoal) */
+  --nw-sage-light: #EEF1EA;   /* alternate sections */
+  --nw-linen: #E7E1D8;        /* secondary backgrounds, dividers */
+
+  /* Brand */
+  --nw-forest: #34573F;       /* buttons, announcement bar, dark sections */
+  --nw-oak-gold: #B8915F;     /* details only: rules, logo accents. Not for body text on light backgrounds. */
+
+  /* Typography */
+  --nw-font-display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+  --nw-font-body: "EB Garamond", Georgia, serif;
+  --nw-font-ui: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --nw-tracking-eyebrow: 0.3em;
+
+  /* Layout */
+  --nw-radius: 2px;           /* gallery look: near-square corners */
+  --nw-max-width: 1440px;
+  --nw-gutter: clamp(16px, 3vw, 40px);
+
+  /* Motion */
+  --nw-ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  --nw-duration: 220ms;
+}

@@ -1,12 +1,14 @@
 # 04-creation — Artwork creation
 
-Status: **being filled** (see `00-management/ROADMAP.md`).
-Who decides: Owner approves artworks; Claude prepares prompts and checks quality.
+Status: **filled in phase 2 (2026-11-28)**, everything PROPOSED until the 7-day production confirms it.
+Who decides: Owner approves tools, purchases and every artwork; Claude prepares prompts and checks quality.
 
-## Planned content
+| File | Content |
+|---|---|
+| `TOOLS.md` | Image tools: proposed Higgsfield Plus, facts recorded on 28/11, questions for support, comparison table |
+| `WORKFLOW.md` | The 7-day production plan, steps from prompt to store, cloud folders |
+| `REGISTRY.md` | Codes and columns of the artwork and site-image registry (the registry itself is in the cloud) |
+| `prompts/` | Prompt books: Day 1 test, 72 Originals, store images, covers, events, social bank |
+| `site-images/` | Web files used on the Dwell draft, with their registry (all PROVISIONAL) |
 
-- `TOOLS.md` — AI tools compared, chosen tool, costs, privacy terms.
-- `WORKFLOW.md` — from prompt to print master: generate, review, upscale, register, export.
-- `prompts/` — prompt books (per session, per collection, per event).
-- `REGISTRY.md` — rules of the artwork registry (the registry itself lives in cloud storage).
-- `site-images/` — web images used on the store, with their status.
+Never here: print masters, raw generations, customer photos. They live in the cloud folders (`WORKFLOW.md`).

@@ -1,13 +1,15 @@
 # 01-brand — Brand identity
 
-Status: **being filled** (see `00-management/ROADMAP.md`).
-Who decides: Owner validates every brand change.
+Status: **filled 2026-11-28** (migration). Who decides: Owner validates every brand change.
 
-## Planned content
+| Path | Content |
+|---|---|
+| `BRAND-PLATFORM.md` | What NekoWoof is, philosophy, audience, tone, what we never say |
+| `VISUAL-IDENTITY.md` | Colors, typography, logo files and uses, references, image rules |
+| `VISUAL-CHARTER.md` | Permanent image rules (no reuse, banner sizes, desktop/mobile, no text in images) |
+| `tokens.css` | Colors, fonts and spacing (palette VALIDATED 2026-11-27) |
+| `logo/` | Logo, favicon, profile pictures (SVG), `png/` exports, `sources/` |
+| `fonts/` | Brand fonts (`files/`) and licenses (`licenses/`) |
+| `references/` | Owner-validated visual references (do not edit) |
 
-- `BRAND-PLATFORM.md` — mission, positioning, promise, tone of voice, what we never say.
-- `VISUAL-IDENTITY.md` — colors (`tokens.css`), typography, logo usage, image style.
-- `VISUAL-CHARTER.md` — permanent image rules (no reuse, banner sizes, desktop/mobile, no text in images).
-- `logo/` — logo, favicon and profile pictures (SVG + PNG) with their sources.
-- `fonts/` — brand fonts and licenses.
-- `references/` — owner-validated visual references.
+Every image added here records its origin (tool, author or license). Print masters and customer photos never go here.

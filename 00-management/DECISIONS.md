@@ -11,8 +11,7 @@ Rules
   `Miarbad404/nekowoof`, branch `site-spec`, commit `452b819`, file `docs/DECISIONS.md`.
 - Baseline: NekoWoof Master Instructions V1.0 and Knowledge Pack V1.0 (2026-11-25). Where an entry below differs
   from them, the entry below applies.
-- Paths name the place a file has in **this** repository. Files not yet moved are still in the old repository until
-  their phase (see `MIGRATION.md`).
+- Paths name the place a file has in this repository (everything was moved on 2026-11-28, see `MIGRATION.md`).
 
 ## 00. General and management
 
@@ -21,6 +20,11 @@ Rules
 - **VALIDATED** — 2026-11-28 (owner): new repository `Miarbad404/nekowoof-brand`, one folder per business area, is
   the single source of truth. The old repository `Miarbad404/nekowoof` will be archived (not deleted) once
   everything is moved.
+- **VALIDATED** — 2026-11-28 (owner): everything else from the old repository is moved at once (phases 2–9 in one
+  pull request), without file-by-file review; documents are adjusted in practice before launch.
+- **VALIDATED** — 2026-11-25: no affiliation and no generic dropshipping at launch; CJ is out of the launch scope.
+- **VALIDATED** — 2026-11-25: Claude works on development; a future team of Grok bots may handle operations, without
+  reactivating the eight former agents. No agent is created without the owner's approval.
 - **VALIDATED** — 2026-11-25: repositories stay private; no additional GitHub subscription.
 - **COMPLETED** — 2026-11-25: GitHub branch protection is not available on this plan; the owner is the only one
   who merges.
