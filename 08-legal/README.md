@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 08. Legal](../00-management/DECISIONS.md#08-legal).
+
 Status: **filled 2026-11-28** (migration). Who decides: Owner decides; professionals advise. Claude never gives
 legal advice as a decision.
 

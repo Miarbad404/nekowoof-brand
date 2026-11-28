@@ -1,6 +1,6 @@
 # AI disclosure
 
-Status: principles **VALIDATED** (Master Instructions §21, `CLAUDE.md`); store wording **PROPOSED**.
+Status: principles **VALIDATED** (Master Instructions §21, [CLAUDE.md](../CLAUDE.md)); store wording **PROPOSED**.
 
 ## Principles
 
@@ -15,7 +15,7 @@ Status: principles **VALIDATED** (Master Instructions §21, `CLAUDE.md`); store 
 - How It Works / FAQ: *"Each artwork is created with the help of AI tools, then reviewed and refined by our team
   before it reaches you. Custom portraits are always approved by you before anything is printed."*
 - Product page note: *"Images are web previews. Your print is produced from the full-resolution file."*
-- Our Story: one honest sentence on AI-assisted creation (`03-store/PAGES/OUR-STORY.md`).
+- Our Story: one honest sentence on AI-assisted creation ([03-store/PAGES/OUR-STORY.md](../03-store/PAGES/OUR-STORY.md)).
 
 To check before launch (owner, possibly with a professional): any US state rules or platform policies on AI
 disclosure in advertising.
