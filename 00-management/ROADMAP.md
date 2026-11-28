@@ -28,6 +28,7 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | PR "Préparation du coffre Obsidian" (CLAUDE.md protocol, MEMORY.md, daily notes, master-note links, skills, hooks, check script, Obsidian settings) | Claude | COMPLETED (PR #4 merged 2026-11-28; check script and hooks tested in the cloud; the 4 skills load in cloud sessions) |
 | **PC travail** (Windows): Git done (2.56.1). Next: GitHub Desktop, clone to `C:\NekoWoof\nekowoof-brand`, Obsidian (Git plugin and settings arrive with the vault), Python (install manager + aliases), Claude Code update, `gh` | Owner + Claude | PENDING — remind the owner |
 | **PC maison** (Windows, hostname SetupGame) | Owner + Claude | COMPLETED 2026-11-28 — tested: Git, GitHub Desktop, clone `C:\NekoWoof\nekowoof-brand`, Obsidian links and daily notes, manual then automatic sync (every 10 min, commit `a699e17`), merge without overwrite (commit `b0fa4cf`), Python, Claude Code 2.1.332, resume (`/nw-resume` auto-selected, start hook), protection of B files (hook), end-of-turn check (broken link), memory written in the vault and synced, `gh` CLI |
+| New Claude project "NekoWoof — Atelier" (no documents, instructions only; test: "Reprends NekoWoof" shows the real state) | Owner creates, Claude checks | PENDING |
 | PC portable (Windows), phone (Claude Code cloud) — remind the owner when he works from them | Owner + Claude | FUTURE |
 
 ## Next work (Claude)

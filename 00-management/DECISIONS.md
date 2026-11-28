@@ -23,8 +23,10 @@ Rules
   Obsidian Sync for now.
 - **VALIDATED** — 2026-11-28 (owner): infrastructure must speed up NekoWoof, not delay it: minimal setup, tested,
   then back to commercial priorities; improvements come from real missions.
-- **PROPOSED** — 2026-11-28: replace the Claude project docs by a short pointer to this repository (avoids stale
-  copies).
+- **VALIDATED** — 2026-11-28 (owner): "on oublie projet nekowoof dans claude, et on fait un autre projet qui est aussi
+  toujours à jour avec github et obsidian". The old Claude project "NEKOWOOF — Fine Pet Art & Lifestyle" is no
+  longer used (kept, not deleted; its docs 00–09 are outdated). New Claude project "NekoWoof — Atelier": no documents,
+  only instructions that make each conversation read this repository live (see ROADMAP section C).
 - **VALIDATED** — 2026-11-28 (owner): phase order — artwork creation (phase 2) comes right after the decision
   register, to prepare the 7-day production; proxavollc.com stays under `08-legal/` for now.
 - **VALIDATED** — 2026-11-28 (owner): new repository `Miarbad404/nekowoof-brand`, one folder per business area, is

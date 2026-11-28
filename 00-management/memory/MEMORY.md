@@ -18,6 +18,8 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - PC maison: GitHub CLI `gh` installed and signed in to the account Miarbad404 (owner, 2026-11-28).
 
 ## How we work
+- Claude project to use: "NekoWoof — Atelier" (instructions only, reads this repository live). The old project
+  "NEKOWOOF — Fine Pet Art & Lifestyle" and its docs 00–09 are outdated: never rely on them (2026-11-28).
 - Repository = Obsidian vault; official version = GitHub `main`. Categories A / B: see [CLAUDE.md](../../CLAUDE.md).
 - Procedures (Jobs) are notes in the vault; skills in `.claude/skills/` only trigger them: see the Jobs index in
   [README](../../README.md#jobs).
