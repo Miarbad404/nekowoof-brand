@@ -5,10 +5,10 @@ record every change here with its date.
 
 | File | Content | Day |
 |---|---|---|
-| `DAY-1-TEST.md` | Comparison test: 5 pets × 4 styles × 3 models | 1 |
-| `ORIGINALS.md` | 72 Originals artworks, one prompt per code | 2–3 |
-| `SITE-IMAGES.md` | Store images per slot (desktop and mobile) | 4 |
-| `EVENTS-AND-SOCIAL.md` | Collection covers, 9 US events, social bank | 5 |
+| [DAY-1-TEST.md](DAY-1-TEST.md) | Comparison test: 5 pets × 4 styles × 3 models | 1 |
+| [ORIGINALS.md](ORIGINALS.md) | 72 Originals artworks, one prompt per code | 2–3 |
+| [SITE-IMAGES.md](SITE-IMAGES.md) | Store images per slot (desktop and mobile) | 4 |
+| [EVENTS-AND-SOCIAL.md](EVENTS-AND-SOCIAL.md) | Collection covers, 9 US events, social bank | 5 |
 
 ## How a prompt is built
 

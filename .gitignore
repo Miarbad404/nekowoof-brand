@@ -20,3 +20,13 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Claude Code — machine-specific files (never shared)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Obsidian — files that change on every use or are device-specific
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
