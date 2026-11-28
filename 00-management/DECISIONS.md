@@ -153,6 +153,15 @@ Rules
 
 ## 05. Suppliers
 
+- **PROPOSED** — 2026-11-28: supplier ranking 1) Prodigi, 2) Lumaprints (US wall art), 3) Gelato or Printify standard
+  service as backup for gifts; FinerWorks set aside (no hold before printing, required for Custom Creations). Final
+  choice between "Prodigi only" and "Lumaprints for wall art + Prodigi for gifts", after the samples
+  ([05-suppliers/SUPPLIER-RECAP.md](../05-suppliers/SUPPLIER-RECAP.md) §5).
+- **PROPOSED** — 2026-11-28: samples at the end of the Higgsfield week: the same print, frame and canvas (same size,
+  same Originals artwork) at Prodigi (−50 % first sample) and Lumaprints ($50 credit); free accounts created during
+  the week. Ordering is spending: owner approval first.
+- **PROPOSED** — 2026-11-28: supplier photos only for the chosen supplier; never antique gold or silver frames
+  (visual charter); keep black, white and natural.
 - **PENDING** — Print-on-demand suppliers: multi-supplier architecture, regional production preferred. None
   validated. Qualification work in [05-suppliers/](../05-suppliers/README.md).
 

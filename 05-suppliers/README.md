@@ -18,5 +18,6 @@ mentions of the Studio theme, Mission A/B and the 6-step Atelier reflect the con
 the data fields, facts and approval gate still apply. A `COMPARISON.md` in English will be written once quotes
 and samples exist.
 
-Next steps (owner): authorize contacting Prodigi and Lumaprints with the prepared questions; then quotes per SKU and
-ZIP, samples, quality check, selection.
+Answers received from Prodigi, Lumaprints, FinerWorks, Gelato and Printify (26–28/11) and the PROPOSED ranking:
+[SUPPLIER-RECAP.md](SUPPLIER-RECAP.md) §4–5. Next steps: [ROADMAP](../00-management/ROADMAP.md) section B (free
+accounts, identical samples at Prodigi and Lumaprints, then the final choice).

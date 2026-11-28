@@ -1,6 +1,6 @@
 # NekoWoof — dossier fournisseurs et logistique
 
-Dernière synthèse : 27 novembre 2026. Responsable : conversation fournisseurs du projet NekoWoof (direction / Shill NekoWoof). Ce document constitue le point de transmission vers Claude Code, pas une autorisation d'intégration ou d'achat.
+Dernière synthèse : 27 novembre 2026, complétée le 28 novembre 2026 (réponses du 26 au 28/11, classement proposé). Responsable : conversation fournisseurs du projet NekoWoof (direction / Shill NekoWoof). Ce document constitue le point de transmission vers Claude Code, pas une autorisation d'intégration ou d'achat.
 
 ## 1. Périmètre et état des décisions
 
@@ -45,6 +45,7 @@ Dernière synthèse : 27 novembre 2026. Responsable : conversation fournisseurs 
 - Dommage/défaut : photos produit et emballage, réclamation dans les 30 jours après livraison, réimpression ou remboursement à leurs frais selon email.
 - Colis perdu : réclamation dans les 90 jours après expédition. Pas de retour de convenance pour produits personnalisés.
 - Offre : compte gratuit, 50 % sur le premier échantillon en communiquant le numéro de commande. Modalités/remboursement, destination et frais à confirmer avant dépense.
+- Kit de photos officielles reçu (28/11, 20 archives, ~90 Mo) : photos de vrais produits (cadres avec le dos, toiles de 38 mm et leurs tranches, toiles encadrées…), cadres vides pour les mockups, emballages kraft sans marque. Utilisation libre dans nos fiches produits selon Etleva (conditions à relire). Stockage dans le cloud (`NekoWoof-Art/05-suppliers/prodigi/`), jamais dans Git.
 - Sources : [Portfolio](https://www.prodigi.com/download/product-range/prodigi-portfolio.pdf), [tarifs](https://dashboard.prodigi.com/pricing/), [cadres](https://www.prodigi.com/products/wall-art/framed-prints/), [photos](https://www.prodigi.com/downloads/), [inserts](https://www.prodigi.com/branded-packaging-inserts/), [Shopify](https://www.prodigi.com/shopify-print-on-demand-app/), [API](https://www.prodigi.com/print-api/docs/), [inscription](https://dashboard.prodigi.com/register/1).
 
 ## 3. Lumaprints — réponse directe d'Ivan Mendez, Onboarding Specialist
@@ -75,7 +76,7 @@ Dernière synthèse : 27 novembre 2026. Responsable : conversation fournisseurs 
 - API : prix, shipping, soumission, statut, tracking. Vérifier restrictions de coexistence application/API pour une même configuration et sandbox avant intégration. Aucun double envoi.
 - Dommage/défaut : 14 jours après livraison, numéro commande, photos article et emballage, description ; remplacement/remboursement après examen, retour généralement non requis pour défaut confirmé.
 - Perte : contacter support avec tracking, enquête transporteur ; délai de réclamation à confirmer. Retours de convenance à confirmer. Pas de représentant dédié ; support/onboarding.
-- Offre : compte gratuit, crédit 50 USD après transmission de l'adresse email du compte ; application automatique au checkout selon email. Couverture des frais et destination à confirmer. Possibilité d'appel onboarding.
+- Offre : compte gratuit, crédit 50 USD pour des échantillons avec nos œuvres : créer le compte, puis donner son adresse email à Ivan (rappel du 26/11) ; application automatique au checkout selon email. Couverture des frais et destination à confirmer. Possibilité d'appel onboarding.
 - Sources : [papier](https://www.lumaprints.com/fine-art-paper-prints/), [cadres papier](https://www.lumaprints.com/framed-fine-art-paper/), [canvas](https://www.lumaprints.com/canvas-prints/), [canvas encadré](https://www.lumaprints.com/framed-canvas/), [API](https://api-docs.lumaprints.com/), [inscription](https://dashboard.lumaprints.com/account/register/), [onboarding](https://calendly.com/winver/lumaprintsnewwebsitedemo).
 
 ### Guide colorimétrique fourni (PDF Lumaprints Color Profile Guide, 6 pages)
@@ -85,14 +86,28 @@ Dernière synthèse : 27 novembre 2026. Responsable : conversation fournisseurs 
 - p.6 : JPG/PNG avec ICC Adobe RGB ou sRGB incorporé.
 - Le PDF original reste dans la conversation projet ; ce fichier contient son résumé, pas une copie du PDF ni des pièces jointes privées.
 
-## 4. Autres contacts reçus le 27 novembre
+## 4. Autres contacts reçus du 26 au 28 novembre
 
-- Printify, Neti Kaljurand : Enterprise généralement environ 500 commandes merch/mois minimum, AOV environ 20 USD. Propose orientation vers support self-service si en dessous. Ce n'est pas un refus de service standard. Ne pas annoncer un volume fictif. [Tarification](https://printify.com/pricing/).
-- Gelato, Avery Collins : formulaire Platinum orienté volumes importants/expansion ; demande produits, régions, volumes prévus ; support standard disponible. Aucun seuil chiffré annoncé. [Gelato](https://www.gelato.com/).
-- Printful et FinerWorks : candidats à évaluer, pas de qualification finale documentée ici. [Printful](https://www.printful.com/) / [FinerWorks](https://finerworks.com/).
+- Printify, Neti Kaljurand : Enterprise généralement environ 500 commandes merch/mois minimum, AOV environ 20 USD. Propose orientation vers support self-service si en dessous. Ce n'est pas un refus de service standard. Ne pas annoncer un volume fictif. → Service standard (27/11). [Tarification](https://printify.com/pricing/).
+- Gelato, Avery Collins : formulaire Platinum orienté volumes importants/expansion ; demande produits, régions, volumes prévus ; support standard disponible. Aucun seuil chiffré annoncé. Réponse du 28/11 générique (catalogue, webinaire, support). [Gelato](https://www.gelato.com/).
+- FinerWorks, Jasper Blake (27/11) : fabrication au Texas ; tirages giclée (studio certifié Hahnemühle), toiles, cadres (200+ modèles), mugs ; pas de coussins, coques ni textile. Fabrication 1–4 jours ouvrés, cadres 10–15 jours. Expédition neutre (« blind »), sans carte ni logo. Pas d'aperçu et **pas d'attente avant impression**. App Shopify pas encore approuvée (commandes manuelles ou API v2 en attendant). Kit d'échantillons 20 USD + bon de 20 USD. [FinerWorks](https://finerworks.com/).
+- Printful : candidat à évaluer, pas de qualification finale documentée ici. [Printful](https://www.printful.com/).
 - Les réponses email proposées dans le chat n'ont pas été confirmées envoyées. Vérifier l'historique auprès du propriétaire avant relance.
 
 ## 5. Décisions provisoires et prochaine qualification
+
+**Classement PROPOSED (28/11)** :
+1. Prodigi : tout le catalogue, attente de notre accord avant impression, logo au dos des cadres et des toiles, ateliers internationaux ; aucune vérification des fichiers.
+2. Lumaprints : tableaux aux USA seulement, bois massif, extras gratuits, vérification des fichiers.
+3. Gelato ou Printify en service standard : secours pour les cadeaux.
+- FinerWorks écarté : pas d'attente avant impression, indispensable pour Custom Creations.
+- Choix final entre « Prodigi seul » et « Lumaprints pour les tableaux + Prodigi pour les cadeaux », après les échantillons.
+
+**Échantillons PROPOSED (28/11)** : à la fin de la semaine Higgsfield, commander chez Prodigi et chez Lumaprints les mêmes échantillons (tirage, cadre, toile, même taille, même œuvre Originals), avec −50 % sur le premier échantillon chez Prodigi et le crédit de 50 USD chez Lumaprints. Comptes gratuits à créer pendant la semaine. La commande est une dépense : accord du propriétaire avant.
+
+**Photos fournisseurs PROPOSED (28/11)** : les utiliser seulement pour le fournisseur choisi (pas de fausse promesse) ; jamais les cadres dorés ou argentés antiques ([charte visuelle](../01-brand/VISUAL-CHARTER.md)) ; garder le noir, le blanc et le naturel.
+
+Notes du 27/11 (contexte) :
 
 Prodigi : candidat principal polyvalent (wall art + accessoires + expansion internationale).
 Lumaprints : candidat spécialiste wall art USA et alternative potentielle principale selon prix et échantillons. Ne pas imposer deux fournisseurs dès le départ : coûts d'expéditions séparées, support et cohérence qualité.

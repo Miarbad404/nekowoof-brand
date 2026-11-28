@@ -51,4 +51,8 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 | 7-day production plan (test, Originals, site images, events, social bank) | Owner + Claude | FUTURE |
 | Put the new logo and favicon on the Dwell draft | Claude (needs Chrome on the owner's computer) | PENDING |
 | Add the Shop by Breed tab to the Dwell menu (once breed pages have artworks) | Claude (needs Chrome) | PENDING |
+| Suppliers: create free Prodigi and Lumaprints accounts during the Higgsfield week; send the Lumaprints account email to Ivan ($50 sample credit) | Owner | PENDING |
+| Suppliers: store the Prodigi photo kit in the cloud (`NekoWoof-Art/05-suppliers/prodigi/`), never in Git; re-read its terms of use | Owner | PENDING |
+| Suppliers: end of the Higgsfield week, order the same samples at Prodigi and Lumaprints (needs owner approval: spending) | Owner | PENDING |
+| Suppliers: final choice "Prodigi only" or "Lumaprints wall art + Prodigi gifts" after the samples (ranking PROPOSED) | Owner + Claude | PENDING |
 | Supplier validation → prices and product specifications | Owner + suppliers work | PENDING |
