@@ -6,7 +6,7 @@ Status per line: TODO · DONE.
 | Source (old repo / Claude project) | Destination | What to keep | Status |
 |---|---|---|---|
 | `CLAUDE.md` | `CLAUDE.md` | Rules, approvals, honesty | DONE |
-| `docs/DECISIONS.md` | `00-management/DECISIONS.md` | All current entries, regrouped by area | TODO |
+| `docs/DECISIONS.md` | `00-management/DECISIONS.md` | All current entries, regrouped by area | DONE |
 | `docs/ROADMAP.md` | `00-management/ROADMAP.md` | Next steps | DONE (new version) |
 | `docs/MASTER-SPECIFICATION.md` §1–3, §30 | `01-brand/BRAND-PLATFORM.md`, `VISUAL-IDENTITY.md` | Positioning, atmosphere, frame rule, images | TODO |
 | `docs/VISUAL-CHARTER.md` | `01-brand/VISUAL-CHARTER.md` | All rules (amended banner sizes) | TODO |
