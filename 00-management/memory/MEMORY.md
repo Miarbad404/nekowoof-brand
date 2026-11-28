@@ -24,6 +24,9 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - Daily notes: [sessions/](../sessions/), template in [templates/daily-note.md](../templates/daily-note.md).
 
 ## Pitfalls (verified)
+- Which conversations can update the vault: not decided by the URL (this claude.ai `/chat/` conversation had
+  repository tools and pushed to GitHub). Test at the start: "Reprends NekoWoof" must show the real repository state
+  (open PRs, ROADMAP); if not, no decision is taken there (2026-11-28).
 - Windows: a program installed while terminals are open (git, gh) is invisible until ALL terminal windows are
   closed; restart Claude Code from a new window (2026-11-28).
 - Windows Python: install with the Python install manager (`py install default`); `python`/`python3` work only
