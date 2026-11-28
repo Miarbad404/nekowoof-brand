@@ -11,7 +11,7 @@ Rules
   `Miarbad404/nekowoof`, branch `site-spec`, commit `452b819`, file `docs/DECISIONS.md`.
 - Baseline: NekoWoof Master Instructions V1.0 and Knowledge Pack V1.0 (2026-11-25). Where an entry below differs
   from them, the entry below applies.
-- Paths name the place a file has in this repository (everything was moved on 2026-11-28, see `MIGRATION.md`).
+- Paths name the place a file has in this repository (everything was moved on 2026-11-28, see [MIGRATION.md](MIGRATION.md)).
 
 ## 00. General and management
 
@@ -92,7 +92,7 @@ Rules
 
 ## 02. Offer
 
-- **PROPOSED** — 2026-11-28: Originals catalogue plan (`02-offer/ORIGINALS-PLAN.md`): 7 collections in 12 groups,
+- **PROPOSED** — 2026-11-28: Originals catalogue plan ([02-offer/ORIGINALS-PLAN.md](../02-offer/ORIGINALS-PLAN.md)): 7 collections in 12 groups,
   72 artworks over 36 breeds, codes `NW-OR-<group>-<nnnn>`, one breed at most once per collection, colour variants
   for popular breeds.
 - **VALIDATED — 2026-11-28 (owner)**: "Je valide l'option A". Originals volume = option A: the 72 planned artworks
@@ -143,13 +143,13 @@ Rules
 - **PROPOSED** — 2026-11-28: image tool **Higgsfield Plus** for Originals, store images and social content (annual
   Black Friday price only if refundable and confirmed at checkout, otherwise monthly). First 7 days: comparison test,
   then mass generation with unlimited models only (no credits, keeps the refund possible). Checked facts and
-  candidates: `04-creation/TOOLS.md`.
+  candidates: [04-creation/TOOLS.md](../04-creation/TOOLS.md).
 - **PENDING** — AI image model per style, chosen after the comparison test.
 
 ## 05. Suppliers
 
 - **PENDING** — Print-on-demand suppliers: multi-supplier architecture, regional production preferred. None
-  validated. Qualification work in `05-suppliers/`.
+  validated. Qualification work in [05-suppliers/](../05-suppliers/README.md).
 
 ## 06. Operations
 
@@ -175,7 +175,7 @@ Rules
 ## 07. Marketing
 
 - **FUTURE** — 2026-11-28 (owner): Instagram and TikTok posting automated with Grok bots, after the store is live.
-  Until then: reserve @nekowoof on both, profile picture `01-brand/logo/social-avatar-green.svg`, no posting before
+  Until then: reserve @nekowoof on both, profile picture [01-brand/logo/social-avatar-green.svg](../01-brand/logo/social-avatar-green.svg), no posting before
   the store has products. Rules to keep when automating: official posting APIs only (Instagram Graph API with a
   professional account, TikTok Content Posting API); human approval before each post; AI-content label on
   realistic AI images; no unverified claims (prices, delays, hand-painted); no pet photos without the owner's
@@ -187,7 +187,7 @@ Rules
 ## 08. Legal
 
 - **PROPOSED** — 2026-11-25: proxavollc.com repositioning — Proxavo LLC presented as the U.S. company that creates
-  and operates NekoWoof, verified facts only (`08-legal/COMPANY.md`). Nothing published.
+  and operates NekoWoof, verified facts only ([08-legal/COMPANY.md](../08-legal/COMPANY.md)). Nothing published.
 - **VALIDATED** — Baseline rules: no fake reviews, testimonials, certifications, promotions or guarantees; no ®
   without a valid registration; no "handcrafted", "hand-painted", museum-quality, delivery or origin claims unless
   verified; AI-assisted art is never presented as hand-painted; no customer photo in the catalogue without specific

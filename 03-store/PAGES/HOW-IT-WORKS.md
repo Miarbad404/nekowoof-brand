@@ -10,5 +10,5 @@ No physical custom order goes to production, and no final custom digital file is
 **Originals, 5 steps:** discover → select → choose the product → pay → download, or production and shipping.
 No approval step.
 
-Then: a privacy block (what happens to the photo, once decided — `06-operations/CUSTOMER-PHOTOS.md`), verified
-delivery information only, and the FAQ (`06-operations/SUPPORT.md`).
+Then: a privacy block (what happens to the photo, once decided — [06-operations/CUSTOMER-PHOTOS.md](../../06-operations/CUSTOMER-PHOTOS.md)), verified
+delivery information only, and the FAQ ([06-operations/SUPPORT.md](../../06-operations/SUPPORT.md)).

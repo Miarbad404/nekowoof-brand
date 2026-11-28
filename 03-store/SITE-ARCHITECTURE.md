@@ -2,7 +2,7 @@
 
 Status: navigation **VALIDATED** (six tabs, 2026-11-28); the rest is the reference for configuring Dwell, adjusted in
 practice. Sources: old repository `docs/SITE-ARCHITECTURE.md` §1, §5 and `docs/MASTER-SPECIFICATION.md` §4–5,
-§15–17, §20–25, §29. Page content: `PAGES/`. Order and photo rules: `06-operations/`.
+§15–17, §20–25, §29. Page content: [Home](PAGES/HOME.md), [Custom Creations](PAGES/CUSTOM-CREATIONS.md), [Originals](PAGES/ORIGINALS.md), [How It Works](PAGES/HOW-IT-WORKS.md), [Our Story](PAGES/OUR-STORY.md), [other pages](PAGES/OTHER-PAGES.md). Order and photo rules: [06-operations/](../06-operations/README.md).
 
 The store uses the standard theme **Dwell** configured in the editor. This file says *what* the store must do;
 custom code only where the editor cannot do it, after the owner agrees.
@@ -40,14 +40,14 @@ flowchart LR
 | Our Story | Our Story page | — |
 
 Status on the Dwell draft: five tabs configured on 27/11; **Shop by Breed to add** once breed pages have artworks
-(`00-management/ROADMAP.md`).
+([00-management/ROADMAP.md](../00-management/ROADMAP.md)).
 
 Utilities: search, account, wishlist, cart, order tracking (native order status page), country/currency selector
 hidden while only the US is active, contact, FAQ, policies.
 
 ## 2. Header
 
-**Desktop** (target: `01-brand/references/02_HOME_FINISH_REFERENCE.png`):
+**Desktop** (target: [01-brand/references/02_HOME_FINISH_REFERENCE.png](../01-brand/references/02_HOME_FINISH_REFERENCE.png)):
 1. thin forest-green announcement bar, verified messages only;
 2. search left, logo centered, account / wishlist / cart (and locale if needed) right;
 3. the six tabs centered below the logo. Compact sticky header on scroll.
@@ -82,7 +82,7 @@ Test on iOS and Android, main screen sizes.
 - **Search** finds an artwork, collection, breed, style or product type; illustrated suggestions; a no-results page
   with alternatives. Native predictive search; styles and breeds need tags or metafields to be searchable.
 - **Filters:** Dogs/Cats, breed, collection, style, product type, format, price, availability. A filter with no
-  possible result is never shown. Search & Discovery app (free, official) — store-wide, see `SHOPIFY-SAFETY.md`.
+  possible result is never shown. Search & Discovery app (free, official) — store-wide, see [SHOPIFY-SAFETY.md](SHOPIFY-SAFETY.md).
 - **Wishlist:** theme or browser storage first; sync through the customer account later.
 
 ## 5. Cart and checkout
@@ -91,14 +91,14 @@ Test on iOS and Android, main screen sizes.
 - The cart shows product and universe, quantity, style or artwork, size / finish / options, price, total, useful
   delivery information; items can be edited and removed. Custom choices stay attached to the line (line item
   properties).
-- The customer photo is never exposed by a public URL (`06-operations/CUSTOMER-PHOTOS.md`).
+- The customer photo is never exposed by a public URL ([06-operations/CUSTOMER-PHOTOS.md](../06-operations/CUSTOMER-PHOTOS.md)).
 - No fake prices, fake discounts or hidden fees. Test data on the dev store is marked as test.
 
 ## 6. Customer account
 
 Orders, tracking, custom orders, **proofs (view, approve, request a revision)**, digital downloads, personal details.
 Shopify's native account does not handle proofs: at launch the private proof page is reached by a signed link in
-the email (`06-operations/PROOF-AND-APPROVAL.md`); integration into the account later (app). [PROPOSED]
+the email ([06-operations/PROOF-AND-APPROVAL.md](../06-operations/PROOF-AND-APPROVAL.md)); integration into the account later (app). [PROPOSED]
 
 ## 7. Footer
 

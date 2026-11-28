@@ -1,12 +1,14 @@
 # Collection covers, US events and social bank — prompt book
 
 Status: **PROPOSED** (2026-11-28). No text in any image: titles, dates and offers are added as live text or as
-platform captions. No post is published without the owner's approval (`07-marketing/`).
+platform captions. No post is published without the owner's approval ([07-marketing/](../../07-marketing/README.md)).
+
+Related: [SOCIAL-MEDIA](../../07-marketing/SOCIAL-MEDIA.md), [VISUAL-CHARTER](../../01-brand/VISUAL-CHARTER.md).
 
 ## Collection covers — 4:5 · 2400 × 3000
 
 One cover per group, never reusing an artwork image (visual charter rule 1). Use the group block from
-`ORIGINALS.md` plus:
+[ORIGINALS.md](ORIGINALS.md) plus:
 
 | Slot | Subject |
 |---|---|
@@ -18,9 +20,9 @@ One cover per group, never reusing an artwork image (visual charter rule 1). Use
 | COVER-FOR | A pair of paws on a soft blanket in golden-hour light |
 | COVER-D50 … COVER-D00 | One scene per decade, using the decade block, with a breed not used for that decade's artworks |
 
-## Nine US events (from `07-marketing/CONTENT-CALENDAR.md`)
+## Nine US events (from [07-marketing/CONTENT-CALENDAR.md](../../07-marketing/CONTENT-CALENDAR.md))
 
-Ratio 4:5 for feed, 9:16 for stories (two separate compositions). Common block from `SITE-IMAGES.md`.
+Ratio 4:5 for feed, 9:16 for stories (two separate compositions). Common block from [SITE-IMAGES.md](SITE-IMAGES.md).
 
 | Event | Breed | Subject |
 |---|---|---|

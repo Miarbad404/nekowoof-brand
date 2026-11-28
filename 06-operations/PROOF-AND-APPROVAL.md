@@ -3,6 +3,8 @@
 Status: approval rule **VALIDATED**; reminders **PROPOSED**; revisions and refunds **PENDING**.
 Sources: old `MASTER-SPECIFICATION.md` §17, `SITE-ARCHITECTURE.md` §4, `DECISIONS.md` §4.
 
+Related: [ORDER-FLOWS](ORDER-FLOWS.md), [CUSTOMER-PHOTOS](CUSTOMER-PHOTOS.md), [APPROVAL-GATE](../05-suppliers/APPROVAL-GATE.md) (supplier side), [POLICIES](../08-legal/POLICIES.md), [decisions 06. Operations](../00-management/DECISIONS.md#06-operations).
+
 ## Rules [VALIDATED]
 
 - No custom physical portrait goes to production, and no final HD file is delivered, before the customer's

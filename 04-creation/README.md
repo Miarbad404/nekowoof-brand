@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 04. Creation](../00-management/DECISIONS.md#04-creation).
+
 Status: **filled in phase 2 (2026-11-28)**, everything PROPOSED until the 7-day production confirms it.
 Who decides: Owner approves tools, purchases and every artwork; Claude prepares prompts and checks quality.
 
@@ -13,4 +15,4 @@ Who decides: Owner approves tools, purchases and every artwork; Claude prepares 
 | [prompts/](prompts/README.md) | Prompt books: Day 1 test, 72 Originals, store images, covers, events, social bank |
 | [site-images/](site-images/README.md) | Web files used on the Dwell draft, with their registry (all PROVISIONAL) |
 
-Never here: print masters, raw generations, customer photos. They live in the cloud folders (`WORKFLOW.md`).
+Never here: print masters, raw generations, customer photos. They live in the cloud folders ([WORKFLOW.md](WORKFLOW.md)).

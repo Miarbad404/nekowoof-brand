@@ -2,6 +2,8 @@
 
 Status: **VALIDATED** rules (moved from the old repository `docs/SHOPIFY-ISOLATION.md`, updated 2026-11-28).
 
+Related: [THEME-LOG](THEME-LOG.md), [APPS](APPS.md), [decisions 03. Store](../00-management/DECISIONS.md#03-store).
+
 Since 2026-11-27 all work happens on the **development store** `nekowoof-dev.myshopify.com`, where menus, pages
 and collections may be edited directly (for example `main-menu`). The table below applies in full **whenever work
 touches the live store `nekowoof.com`**, and nothing is published or changed there without the owner's explicit
@@ -38,4 +40,4 @@ the live store and the rule we follow. Anything not listed here is asked for bef
 
 ## Development store
 The separate development store (chosen 2026-11-27) isolates data from the live store. At launch, themes and catalog
-must be moved or rebuilt on the live store: plan this before importing the catalog (`00-management/ROADMAP.md`).
+must be moved or rebuilt on the live store: plan this before importing the catalog ([00-management/ROADMAP.md](../00-management/ROADMAP.md)).

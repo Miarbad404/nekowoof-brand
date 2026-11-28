@@ -1,6 +1,6 @@
 # Home
 
-Status: structure **VALIDATED**; copy **PROPOSED** (US English). Images: `04-creation/prompts/SITE-IMAGES.md`.
+Status: structure **VALIDATED**; copy **PROPOSED** (US English). Images: [04-creation/prompts/SITE-IMAGES.md](../../04-creation/prompts/SITE-IMAGES.md).
 Sources: old `MASTER-SPECIFICATION.md` §6, `SITE-ARCHITECTURE.md` §2.1.
 
 | # | Section | Content and rules | Mobile |

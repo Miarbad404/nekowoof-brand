@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 05. Suppliers](../00-management/DECISIONS.md#05-suppliers).
+
 Status: **qualification in progress, no supplier validated** (2026-11-28). Who decides: Owner selects suppliers;
 no contact, sample order, subscription or real order without approval.
 

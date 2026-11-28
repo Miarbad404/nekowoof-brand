@@ -1,6 +1,6 @@
 # NekoWoof Originals and Shop by Breed
 
-Status: structure **VALIDATED**; launch collections **PENDING** (`02-offer/ORIGINALS-PLAN.md`); copy PROPOSED.
+Status: structure **VALIDATED**; launch collections **PENDING** ([02-offer/ORIGINALS-PLAN.md](../../02-offer/ORIGINALS-PLAN.md)); copy PROPOSED.
 Sources: old `MASTER-SPECIFICATION.md` §10, `SITE-ARCHITECTURE.md` §2.3.
 
 | Page | Structure |

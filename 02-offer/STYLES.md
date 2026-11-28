@@ -17,9 +17,9 @@ Rules:
   [VALIDATED 2026-11-27]
 - Royal Regalia is one style out of four; the store is not royal-only.
 - No ornate or gilded frame in style examples (frame rule). The two framed example images of 27/11 must be
-  regenerated (`04-creation/site-images/README.md`).
-- The AI model used for each style is chosen after the comparison test (`04-creation/TOOLS.md`). Style prompts:
-  `04-creation/prompts/`.
+  regenerated ([04-creation/site-images/README.md](../04-creation/site-images/README.md)).
+- The AI model used for each style is chosen after the comparison test ([04-creation/TOOLS.md](../04-creation/TOOLS.md)). Style prompts:
+  [04-creation/prompts/](../04-creation/prompts/README.md).
 - Style names are never described as hand-painted.
 
 ## Extensions (FUTURE)

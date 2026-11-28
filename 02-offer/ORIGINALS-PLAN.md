@@ -74,8 +74,8 @@ Customers who do not find their pet's colour are sent to Custom Creations.
 
 ## Files, registry and anti-duplicate checks
 
-Files kept per artwork, registry fields and the checks made before each new artwork: `04-creation/REGISTRY.md`.
-Production steps: `04-creation/WORKFLOW.md`. Prompts: `04-creation/prompts/`.
+Files kept per artwork, registry fields and the checks made before each new artwork: [04-creation/REGISTRY.md](../04-creation/REGISTRY.md).
+Production steps: [04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md). Prompts: [04-creation/prompts/](../04-creation/prompts/README.md).
 
 ## Public previews
 

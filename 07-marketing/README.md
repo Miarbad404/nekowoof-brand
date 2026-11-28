@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 07. Marketing](../00-management/DECISIONS.md#07-marketing).
+
 Status: **filled 2026-11-28** (migration). Who decides: Owner approves every publication and any ad spend.
 
 | File | Content |

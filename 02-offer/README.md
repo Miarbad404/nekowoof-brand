@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 02. Offer](../00-management/DECISIONS.md#02-offer).
+
 Status: **filled 2026-11-28** (migration). Who decides: Owner decides the catalogue and prices.
 
 | File | Content |

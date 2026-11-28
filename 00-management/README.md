@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 00. General and management](DECISIONS.md#00-general-and-management).
+
 Who decides: Owner decides; Claude keeps the documents up to date.
 
 | Note | Content |

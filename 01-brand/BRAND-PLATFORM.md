@@ -1,7 +1,7 @@
 # Brand platform
 
 Status: **VALIDATED** where marked; wording may be refined in practice. Source: old repository
-`docs/MASTER-SPECIFICATION.md` §0–2 and §30, updated with the 2026-11-28 description (`00-management/DECISIONS.md`).
+`docs/MASTER-SPECIFICATION.md` §0–2 and §30, updated with the 2026-11-28 description ([00-management/DECISIONS.md](../00-management/DECISIONS.md)).
 
 ## What NekoWoof is
 
@@ -47,10 +47,10 @@ ones. [VALIDATED 2026-11-26]
 
 ## What we never say
 
-Rules from `CLAUDE.md` and the Master Instructions [VALIDATED]:
+Rules from [CLAUDE.md](../CLAUDE.md) and the Master Instructions [VALIDATED]:
 - no fake reviews, testimonials, certifications, promotions, guarantees or invented company history;
 - no ®; no "handcrafted", "hand-painted", "museum quality", delivery-time or origin claim unless verified;
-- AI-assisted art is never presented as hand-painted; AI use is stated honestly (see `08-legal/AI-DISCLOSURE.md`);
+- AI-assisted art is never presented as hand-painted; AI use is stated honestly (see [08-legal/AI-DISCLOSURE.md](../08-legal/AI-DISCLOSURE.md));
 - no price, size or finish before suppliers are validated;
 - no ornate or gilded frame shown as a product: "We sell royal art, not a royal frame."
 

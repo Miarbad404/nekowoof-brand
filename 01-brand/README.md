@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 01. Brand](../00-management/DECISIONS.md#01-brand).
+
 Status: **filled 2026-11-28** (migration). Who decides: Owner validates every brand change.
 
 | Path | Content |

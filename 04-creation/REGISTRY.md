@@ -1,7 +1,9 @@
 # Artwork and image registry — rules
 
-Status: **PROPOSED** (2026-11-28). The registry itself is a spreadsheet in the cloud folder (`WORKFLOW.md`), not in
-Git. This file defines its columns and checks. Codes come from `02-offer/ORIGINALS-PLAN.md`.
+Status: **PROPOSED** (2026-11-28). The registry itself is a spreadsheet in the cloud folder ([WORKFLOW.md](WORKFLOW.md)), not in
+Git. This file defines its columns and checks. Codes come from [02-offer/ORIGINALS-PLAN.md](../02-offer/ORIGINALS-PLAN.md).
+
+Related: [VISUAL-CHARTER](../01-brand/VISUAL-CHARTER.md) (rules 6–7, registry and duplicates), [site-images registry](site-images/README.md).
 
 ## Codes
 
@@ -50,6 +52,6 @@ Numbers are never reused, even after an artwork is withdrawn.
 2. Same breed + colour + pose anywhere else → avoided (change pose, colour or setting).
 3. Exact duplicate files → detected by `sha256`.
 4. Near-duplicates (resized or re-encoded copies) → compared by eye until a perceptual-hash tool exists
-   (FUTURE, `tools/`).
+   (FUTURE, [tools/](../tools/README.md)).
 5. A site image used in more than one placement → flagged (visual charter rule 1), except a product shown where it
    is sold.

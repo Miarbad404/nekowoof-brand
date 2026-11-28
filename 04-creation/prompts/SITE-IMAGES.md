@@ -1,11 +1,11 @@
 # Store images — prompt book
 
-Status: **PROPOSED** (2026-11-28). Sizes from `01-brand/VISUAL-CHARTER.md`. One breed per image (except the hero),
+Status: **PROPOSED** (2026-11-28). Sizes from [01-brand/VISUAL-CHARTER.md](../../01-brand/VISUAL-CHARTER.md). One breed per image (except the hero),
 each image used in **one placement only**. Desktop and mobile are two separate compositions, never a crop.
 
 **Common block (photographic):** *Realistic lifestyle photograph, bright real home interior, natural daylight,
 warm white and light sage tones with touches of forest green and natural oak, soft shadows, calm and inviting,
-shallow depth of field, high detail, no people's faces.* + universal rules (`README.md`).
+shallow depth of field, high detail, no people's faces.* + universal rules ([README.md](README.md)).
 
 Framed art shown on walls: *thin simple black or natural oak frame, no ornate or gold carved frame.* Product shots
 (canvas, mug, cushion, phone case) wait for the validated supplier references: **BLOCKED** until then.
@@ -24,7 +24,7 @@ Leave a calm empty area where the live text will sit (stated per slot).
 ## Style examples — the same animal in four styles
 
 First generate one **reference photo**: *a Border Collie with a white blaze and one half-white ear, sitting, three-
-quarter view, plain light background, daylight.* Then make the four styles from it with the `DAY-1-TEST.md` style
+quarter view, plain light background, daylight.* Then make the four styles from it with the [DAY-1-TEST.md](DAY-1-TEST.md) style
 prompts and the model chosen per style.
 
 | Slot | Ratio / min size | Content |
@@ -54,6 +54,6 @@ Siberian. (Breeds with the most Originals; others added when they have artworks.
 
 ## To regenerate from the provisional set of 27/11
 
-- `nekowoof-hero.jpg`: faint mark bottom right, and below the 2880 px minimum → replaced by HOME-HERO-D / -M.
-- `nekowoof-style-heritage-oil.jpg`, `nekowoof-style-royal-regalia.jpg`: ornate gold frames → replaced by the
+- [nekowoof-hero.jpg](../site-images/nekowoof-hero.jpg): faint mark bottom right, and below the 2880 px minimum → replaced by HOME-HERO-D / -M.
+- [nekowoof-style-heritage-oil.jpg](../site-images/nekowoof-style-heritage-oil.jpg), [nekowoof-style-royal-regalia.jpg](../site-images/nekowoof-style-royal-regalia.jpg): ornate gold frames → replaced by the
   style examples above.

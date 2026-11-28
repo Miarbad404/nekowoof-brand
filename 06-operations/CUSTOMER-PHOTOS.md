@@ -6,7 +6,7 @@ Sources: old `SITE-ARCHITECTURE.md` §3 and §5.2, `MASTER-SPECIFICATION.md` §1
 ## Non-negotiable [VALIDATED]
 
 - Customer photos go only to services the owner has authorized and that do not train on them; **never through
-  Higgsfield**. Customer portraits use the chosen model's own paid API (`04-creation/TOOLS.md`).
+  Higgsfield**. Customer portraits use the chosen model's own paid API ([04-creation/TOOLS.md](../04-creation/TOOLS.md)).
 - Never in Git, never in public Shopify Files, never sent to ad or analytics tools.
 - Specific consent before any commercial reuse of a customer photo (catalogue, social media).
 - Never promise absolute protection against screenshots.
@@ -72,4 +72,4 @@ Sources: old `SITE-ARCHITECTURE.md` §3 and §5.2, `MASTER-SPECIFICATION.md` §1
 |---|---|---|
 | D1 | When the photo leaves the device | B: private upload before payment |
 | D2 | Storage provider, retention and deletion period, processor list | Delete N days after final delivery, and on request |
-| D5 | Minimum photo resolution | Set with the art workflow (`04-creation/WORKFLOW.md`) |
+| D5 | Minimum photo resolution | Set with the art workflow ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)) |

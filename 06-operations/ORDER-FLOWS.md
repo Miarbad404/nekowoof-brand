@@ -1,15 +1,17 @@
 # Order flows
 
 Status: rules **VALIDATED**; Custom ordering method and automation **PENDING**. Sources: old `SITE-ARCHITECTURE.md`
-§4, `MASTER-SPECIFICATION.md` §8, §18. Approval details: `PROOF-AND-APPROVAL.md`.
+§4, `MASTER-SPECIFICATION.md` §8, §18. Approval details: [PROOF-AND-APPROVAL.md](PROOF-AND-APPROVAL.md).
+
+Related: [CUSTOMER-PHOTOS](CUSTOMER-PHOTOS.md), [DIGITAL-DELIVERY](DIGITAL-DELIVERY.md), [Custom Creations page](../03-store/PAGES/CUSTOM-CREATIONS.md), [decisions 06. Operations](../00-management/DECISIONS.md#06-operations).
 
 ## How a Custom Creations order is placed — PENDING (decision D3)
 
 The 6-step Atelier configurator was abandoned with the custom theme (2026-11-27). Options:
 1. native product options + photo sent after purchase;
-2. a personalization app (cost and privacy to check, `03-store/APPS.md`);
+2. a personalization app (cost and privacy to check, [03-store/APPS.md](../03-store/APPS.md));
 3. a small custom block (needs owner approval for custom code).
-Decided once the theme and supplier offers are known. What the order must collect: `02-offer/OFFER.md`.
+Decided once the theme and supplier offers are known. What the order must collect: [02-offer/OFFER.md](../02-offer/OFFER.md).
 
 ## After payment
 
@@ -52,7 +54,7 @@ launch**, automated later (plain code, not AI agents, for these deterministic st
 4. **Mixed carts**: Originals lines fulfilled normally, Custom lines held; split shipping if needed (cost PENDING).
 5. **No duplicates**: one release per line, idempotent (no double production or notification).
 
-Supplier-side rules and test cases T01–T10: `05-suppliers/APPROVAL-GATE.md`.
+Supplier-side rules and test cases T01–T10: [05-suppliers/APPROVAL-GATE.md](../05-suppliers/APPROVAL-GATE.md).
 
 ## Back office capabilities (target)
 

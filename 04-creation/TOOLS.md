@@ -12,7 +12,7 @@ Source: old repository `docs/ROADMAP.md` (session of 2026-11-28 morning) and `do
 | Upscaling print masters | To choose during the 7 days (Higgsfield upscaler or a dedicated tool) | PENDING |
 
 **Customer photos never go through Higgsfield**: it trains on user content by default, and no-training is offered
-on Enterprise only. [VALIDATED rule, `00-management/DECISIONS.md` §06]
+on Enterprise only. [VALIDATED rule, [00-management/DECISIONS.md](../00-management/DECISIONS.md) §06]
 Photos of the owner's and friends' pets may be used for the Day 1 test only with their owners' consent.
 
 ## Higgsfield Plus — facts recorded on 2026-11-28 (owner's regional pricing)
@@ -39,7 +39,7 @@ auto-renewal; send Claude the purchase date (the refund deadline is day 6 at the
 ## Comparison candidates
 
 GPT Image (OpenAI) · Google Nano Banana Pro · Seedream (ByteDance) · FLUX.2 Pro (Black Forest Labs) · Adobe Firefly.
-Day 1 test protocol: `prompts/DAY-1-TEST.md`. Results go in a table here (model × style: resemblance, art quality,
+Day 1 test protocol: [prompts/DAY-1-TEST.md](prompts/DAY-1-TEST.md). Results go in a table here (model × style: resemblance, art quality,
 artifacts, speed), then the owner chooses one model per style.
 
 | Style | Model A | Model B | Model C | Chosen |
@@ -52,5 +52,5 @@ artifacts, speed), then the owner chooses one model per style.
 ## Rules for any tool
 
 - Check the terms before use: who owns the output, commercial use, training on inputs, data retention.
-- Record in the registry which tool and model made each image (`REGISTRY.md`).
+- Record in the registry which tool and model made each image ([REGISTRY.md](REGISTRY.md)).
 - No paid plan, credits or API key without the owner's approval. API keys never in Git or chat.

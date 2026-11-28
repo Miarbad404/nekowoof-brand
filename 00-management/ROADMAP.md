@@ -6,9 +6,9 @@ Updated 2026-11-28 (evening). Statuses: VALIDATED · PROPOSED · PENDING · FUTU
 
 | Phase | Content | Status |
 |---|---|---|
-| 0 | Structure: folders, README per area, rules (`CLAUDE.md`), migration map | COMPLETED (PR #1 merged 2026-11-28) |
+| 0 | Structure: folders, README per area, rules ([CLAUDE.md](../CLAUDE.md)), migration map | COMPLETED (PR #1 merged 2026-11-28) |
 | 1 | Steering: decision register regrouped by area, roadmap | COMPLETED (PR #2 merged 2026-11-28) |
-| 2 | **Creation first** (owner, 2026-11-28): tools comparison, workflow, prompt books for the 7-day production, registry rules, site images — plus what it needs from other areas: `01-brand/VISUAL-CHARTER.md` and `02-offer/ORIGINALS-PLAN.md` | COMPLETED (PR #3 merged 2026-11-28) |
+| 2 | **Creation first** (owner, 2026-11-28): tools comparison, workflow, prompt books for the 7-day production, registry rules, site images — plus what it needs from other areas: [01-brand/VISUAL-CHARTER.md](../01-brand/VISUAL-CHARTER.md) and [02-offer/ORIGINALS-PLAN.md](../02-offer/ORIGINALS-PLAN.md) | COMPLETED (PR #3 merged 2026-11-28) |
 | 3 | Brand: platform, visual identity, logo, fonts, references | COMPLETED (PR #3 merged 2026-11-28) |
 | 4 | Offer: universes, families, styles, pricing placeholder (Originals plan already done in phase 2) | COMPLETED (PR #3 merged 2026-11-28) |
 | 5 | Store: architecture, page-by-page content, Dwell configuration log, apps, live-store safety | COMPLETED (PR #3 merged 2026-11-28) |
@@ -33,8 +33,8 @@ one pull request (owner, 2026-11-28); documents are adjusted in practice before 
 
 ## Next work (Claude)
 
-1. Prepare the 7-day production with the owner once Higgsfield is bought (`04-creation/WORKFLOW.md`).
-2. Dwell draft: logo, favicon, Shop by Breed tab, new images (`03-store/THEME-LOG.md`).
+1. Prepare the 7-day production with the owner once Higgsfield is bought ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)).
+2. Dwell draft: logo, favicon, Shop by Breed tab, new images ([03-store/THEME-LOG.md](../03-store/THEME-LOG.md)).
 3. Translate the supplier documents to English when `05-suppliers/COMPARISON.md` is written.
 
 ## B. Project steps waiting outside this repository

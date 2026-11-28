@@ -16,7 +16,7 @@
 - 
 
 ## Lessons
-- (if durable: also one line in ../memory/MEMORY.md)
+- (if durable: also one line in [MEMORY.md](../memory/MEMORY.md))
 
 ## Next actions
 - Owner:

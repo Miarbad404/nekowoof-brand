@@ -1,6 +1,6 @@
 # Site images — registry (web files)
 
-Status of every file below: **PROVISIONAL** (2026-11-27). None meets the visual charter (`01-brand/VISUAL-CHARTER.md`):
+Status of every file below: **PROVISIONAL** (2026-11-27). None meets the visual charter ([01-brand/VISUAL-CHARTER.md](../../01-brand/VISUAL-CHARTER.md)):
 all are below the minimum sizes and none has a separate mobile composition. They validate the structure only and
 will be replaced by the images of `../prompts/SITE-IMAGES.md`, registered with the columns of `../REGISTRY.md`.
 

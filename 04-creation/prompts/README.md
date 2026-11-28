@@ -3,6 +3,8 @@
 Status: **PROPOSED** (2026-11-28), version 1. Prompts are in English. They will be tuned after the Day 1 test:
 record every change here with its date.
 
+Related: [WORKFLOW](../WORKFLOW.md), [REGISTRY](../REGISTRY.md), [VISUAL-CHARTER](../../01-brand/VISUAL-CHARTER.md), [VISUAL-IDENTITY](../../01-brand/VISUAL-IDENTITY.md), [ORIGINALS-PLAN](../../02-offer/ORIGINALS-PLAN.md), [STYLES](../../02-offer/STYLES.md).
+
 | File | Content | Day |
 |---|---|---|
 | [DAY-1-TEST.md](DAY-1-TEST.md) | Comparison test: 5 pets × 4 styles × 3 models | 1 |

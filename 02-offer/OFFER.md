@@ -10,7 +10,7 @@ Status: universes, families and purchase options **VALIDATED**; launch products,
 | What | An artwork made from the customer's pet photo | Our own ready-made artworks, in collections |
 | Photo | Required | None |
 | Proof and approval | Yes, before any print or HD file | No |
-| Browse by | Product · Style (`STYLES.md`) · Breed (examples) | Product · Collection (`ORIGINALS-PLAN.md`) · Breed |
+| Browse by | Product · Style ([STYLES.md](STYLES.md)) · Breed (examples) | Product · Collection ([ORIGINALS-PLAN.md](ORIGINALS-PLAN.md)) · Breed |
 
 The customer never needs to know the breed to order a Custom Creation.
 
@@ -25,7 +25,7 @@ The customer never needs to know the breed to order a Custom Creation.
 
 - A family can belong to Custom, Originals or both, depending on the supplier references available.
 - Supplier priority (27/11): Fine Art Print, Framed Art, Gallery Canvas; Framed Canvas to evaluate; mugs,
-  cushions and cases as complements (`05-suppliers/`).
+  cushions and cases as complements ([05-suppliers/](../05-suppliers/README.md)).
 - Each artwork is adapted to its support (composition, wrap, bleed); an artwork is offered only on supports that
   suit it **and** that a validated supplier makes.
 - Families or categories that are not validated stay hidden; no empty category is published.
@@ -36,11 +36,11 @@ The customer never needs to know the breed to order a Custom Creation.
 - The HD file is not systematically included with physical products. It may be sold alone, offered as an add-on,
   or included in some premium offers: PENDING.
 - Custom digital file: delivered after creation and approval. Originals digital file: automatic download after
-  payment (`06-operations/DIGITAL-DELIVERY.md`).
+  payment ([06-operations/DIGITAL-DELIVERY.md](../06-operations/DIGITAL-DELIVERY.md)).
 
 ## What a Custom Creations order collects
 
-Whatever the ordering method (PENDING, `06-operations/ORDER-FLOWS.md`):
+Whatever the ordering method (PENDING, [06-operations/ORDER-FLOWS.md](../06-operations/ORDER-FLOWS.md)):
 - **style** (one of the four launch styles);
 - **format** (Digital Only / Physical Only / Physical + Digital); Digital Only skips support and size;
 - for physical formats, **support** and **size / finish**, from approved offers only;
@@ -56,7 +56,7 @@ preview before payment (tested first on cost, speed, quality and sales impact).
 ## Prices
 
 Hidden until suppliers are validated. `PRICING.md` is created only then (costs per supplier, shipping, margin
-formula from `05-suppliers/QUALIFICATION-2026-11-27.md` §4). No fake prices, fake discounts or hidden fees.
+formula from [05-suppliers/QUALIFICATION-2026-11-27.md](../05-suppliers/QUALIFICATION-2026-11-27.md) §4). No fake prices, fake discounts or hidden fees.
 
 Historical simulation (report of 24/11, not observed sales): about $33.82 contribution before ads for an $80.57
 basket, against a simulated cost per purchase of $42.50 — **the model is not proven yet**. Framed art and add-ons are

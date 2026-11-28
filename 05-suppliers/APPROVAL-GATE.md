@@ -1,4 +1,4 @@
-> **Note 2026-11-28 (Claude):** the 6-step Atelier configurator named here was abandoned on 2026-11-27 (replacement PENDING, see `00-management/DECISIONS.md`). The supplier data fields and the approval gate described below still apply to any Custom Creations ordering method.
+> **Note 2026-11-28 (Claude):** the 6-step Atelier configurator named here was abandoned on 2026-11-27 (replacement PENDING, see [00-management/DECISIONS.md](../00-management/DECISIONS.md)). The supplier data fields and the approval gate described below still apply to any Custom Creations ordering method.
 
 # NEKOWOOF — Contrat de données fournisseurs à transmettre au développement (Mission A)
 

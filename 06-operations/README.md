@@ -2,6 +2,8 @@
 
 ← [Home](../README.md)
 
+Decisions of this area: [DECISIONS — 06. Operations](../00-management/DECISIONS.md#06-operations).
+
 Status: **filled 2026-11-28** (migration). Who decides: Owner decides rules (revisions, refunds, retention); Claude
 designs the flows. Manual with checklists at launch, automated later.
 
