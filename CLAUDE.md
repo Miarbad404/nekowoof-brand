@@ -1,9 +1,10 @@
 # NekoWoof — Fine Pet Art & Lifestyle (Proxavo LLC)
 
-Premium pet art gallery for dogs and cats: wall art (prints, canvas, framed art, digital files), gifts (mugs,
-cushions, phone cases) and personalization, sold on Shopify. Print on demand is the production method, not the
-positioning. Two universes: **Custom Creations** (from the customer's pet photo, proof approved before printing)
-and **NekoWoof Originals** (our own artworks, no photo).
+Online store owned by Proxavo LLC that sells pet wall art (prints, canvas, framed art, digital files), gifts (mugs,
+cushions, phone cases) and personalized pet portraits for dog and cat lovers, on Shopify, with a bright, warm and
+trustworthy look. United States first. Products are made by print-on-demand partners.
+Two universes: **Custom Creations** (from the customer's pet photo, proof approved before printing) and
+**NekoWoof Originals** (our own artworks, no photo).
 
 ## Where things are
 - Start here: `00-management/ROADMAP.md` (next steps) and `00-management/DECISIONS.md` (what is decided).
