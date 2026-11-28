@@ -22,6 +22,9 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 - Daily notes: [sessions/](../sessions/), template in [templates/daily-note.md](../templates/daily-note.md).
 
 ## Pitfalls (verified)
+- Windows: after installing Git, close and reopen PowerShell, otherwise `git` is not found (2026-11-28).
+- Git for Windows choices used on PC travail: default branch `main`, editor Notepad (not Vim), PATH "recommended",
+  bundled OpenSSH, pull = Merge, Git Credential Manager (2026-11-28).
 - GitHub Free private repo: no branch protection or rulesets ("Upgrade to GitHub Pro") — governance relies on
   Claude's rules and the owner's habits (2026-11-28).
 - Cloud sessions: GitHub GraphQL is blocked; use `gh api` REST calls (2026-11-28).
