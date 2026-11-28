@@ -22,8 +22,8 @@ the linked notes. State and next actions are **not** here: see [ROADMAP](../ROAD
 ## Company money (Proxavo LLC)
 - Bank: Wise (company card, USD balance); Mercury is no longer used (owner, 2026-11-28). Tools such as Higgsfield
   are paid with the company Wise card; invoices in the name of Proxavo LLC, kept with the accounting.
-- Expense spreadsheet "Dépenses DropShip" (Google Sheets) in the company Drive (proxavollc@gmail.com); on 2026-11-28
-  it sits in `G:\Mon Drive\Nekowoof-art\Dépenses DropShip`. Outdated (still cites Mercury); the owner updates it. Never copy it into Git.
+- Expense spreadsheet "Dépenses DropShip" (Google Sheets) in the company Drive (proxavollc@gmail.com), folder
+  `Proxavo-Finances` (on PC maison `G:\Mon Drive\Proxavo-Finances`; the drive letter may change on another PC). Outdated (still cites Mercury); the owner updates it. Never copy it into Git.
 
 ## How we work
 - Chat advises, Claude Code writes (owner, 2026-11-28): chats in "NekoWoof — Atelier" never write to the repository;
