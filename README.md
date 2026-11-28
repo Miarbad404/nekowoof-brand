@@ -1,6 +1,8 @@
 # NekoWoof — Fine Pet Art & Lifestyle
 
-Private repository of **NekoWoof**, a premium pet art brand owned by **Proxavo LLC** (United States first).
+Private repository of **NekoWoof**, an online store owned by **Proxavo LLC** that sells **pet wall art** (prints,
+canvas, framed art, digital files), **gifts** (mugs, cushions, phone cases) and **personalized pet portraits** for dog
+and cat lovers, with a bright, warm and trustworthy look. United States first.
 Storefront: nekowoof.com on Shopify. Company site: proxavollc.com.
 
 This repository is the single source of truth for the project: brand, offer, store, artwork creation, suppliers,
