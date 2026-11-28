@@ -140,6 +140,13 @@ Rules
 
 ## 04. Creation
 
+- **VALIDATED** — 2026-11-28 (owner): "je le telecharge et je mets le google proxavollc@gmail.com". Image storage =
+  the Google Drive of the company account proxavollc@gmail.com, folder `Nekowoof-art`. Never images in Git, except
+  the small web images of the site already planned ([04-creation/WORKFLOW.md](../04-creation/WORKFLOW.md)).
+- **PROPOSED** — 2026-11-28: weekly backup copy of the Drive folder on an external disk.
+- **PROPOSED** — 2026-11-28: the artwork registry becomes `04-creation/registry.csv` in this repository (same columns
+  as [04-creation/REGISTRY.md](../04-creation/REGISTRY.md), filled by Claude Code, Drive paths only), instead of a
+  cloud spreadsheet. Not created until the owner validates.
 - **PROPOSED** — 2026-11-28: upscaling with Higgsfield (credits, from 2 per image; ByteDance up to 4K or Topaz by
   factor; no Topaz Generative for final artworks). One upscaled master per validated artwork, product versions derived
   from it without credits; no upscaling on days 1–6; test ByteDance and Topaz on one image first
