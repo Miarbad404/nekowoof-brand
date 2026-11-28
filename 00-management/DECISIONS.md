@@ -15,6 +15,10 @@ Rules
 
 ## 00. General and management
 
+- **VALIDATED** — 2026-11-28 (owner): "je veux que le chat soit juste pour demander d'aide et conseils, et tout ce qui
+  est écriture sur le repos etc se fait dans claude code" — answered "oui" to the rule "le chat conseille, Claude
+  Code écrit". Claude chats (project "NekoWoof — Atelier") read this repository if they can but never write; they end
+  with a block "À enregistrer dans Claude Code". Only Claude Code (on a PC, or the Code tab) writes to the repository.
 - **VALIDATED** — 2026-11-28 (owner): "Je valide ton architecture Claude Code + Obsidian Vault + Obsidian Git +
   GitHub Free" and "les adaptations proposées et la gouvernance simplifiée avec les catégories A et B". The local
   copy of this repository is the Obsidian vault; the official version is GitHub `main`; Markdown links (not
