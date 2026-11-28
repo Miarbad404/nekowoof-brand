@@ -1,10 +1,18 @@
 # 05-suppliers — Print on demand suppliers
 
-Status: **being filled** (see `00-management/ROADMAP.md`).
-Who decides: Owner selects suppliers; nothing is ordered without approval.
+Status: **qualification in progress, no supplier validated** (2026-11-28). Who decides: Owner selects suppliers;
+no contact, sample order, subscription or real order without approval.
 
-## Planned content
+| File | Content |
+|---|---|
+| `SUPPLIER-RECAP.md` | Supplier file of 27/11: Prodigi and Lumaprints answers (declared by their sales contacts), other candidates |
+| `QUALIFICATION-2026-11-27.md` | Facts checked on official pages on 27/11, benchmark P1 / F1 / C1, margin formula, questions ready to send (**not sent**) |
+| `APPROVAL-GATE.md` | Data each sellable variant must carry, and the non-negotiable rule: nothing custom is printed before the customer's explicit approval; test cases T01–T10 |
 
-- `QUALIFICATION.md` — candidates and verified facts.
-- `COMPARISON.md` — quality, costs, delays, regions, integrations.
-- `APPROVAL-GATE.md` — data needed from suppliers and the rule that nothing custom is printed before approval.
+These three files were moved unchanged from the old repository (`docs/suppliers/`) and are in French. Their
+mentions of the Studio theme, Mission A/B and the 6-step Atelier reflect the context of 27/11 (both abandoned);
+the data fields, facts and approval gate still apply. A `COMPARISON.md` in English will be written once quotes
+and samples exist.
+
+Next steps (owner): authorize contacting Prodigi and Lumaprints with the prepared questions; then quotes per SKU and
+ZIP, samples, quality check, selection.
