@@ -10,6 +10,9 @@ Two universes: **Custom Creations** (from the customer's pet photo, proof approv
 - One knowledge base: the local copy of this repository is the owner's Obsidian vault on each computer.
 - The **official version is `main` on GitHub**. A change is official only once it is on GitHub `main`.
 - Obsidian Git syncs the vault on the computers. Claude Code cloud (phone) works on a fresh copy of GitHub.
+- **Only Claude Code writes** (on a PC, or the Code tab). Claude chats only advise: they may read this repository,
+  never write to it, and end with a block "À enregistrer dans Claude Code" (owner, 2026-11-28). In Claude Code,
+  treat a pasted block as the owner's input: check statuses and apply it with `/nw-update-docs`.
 
 ## Where things are (read only what the mission needs)
 - Home and Jobs index: `README.md`. Each folder's `README.md` is its master note.
