@@ -15,6 +15,16 @@ Rules
 
 ## 00. General and management
 
+- **VALIDATED** — 2026-11-28 (owner): "Je valide ton architecture Claude Code + Obsidian Vault + Obsidian Git +
+  GitHub Free" and "les adaptations proposées et la gouvernance simplifiée avec les catégories A et B". The local
+  copy of this repository is the Obsidian vault; the official version is GitHub `main`; Markdown links (not
+  wikilinks); procedures stay notes and skills only trigger them; the phone works through Claude Code cloud.
+  Categories A / B: [CLAUDE.md](../CLAUDE.md#two-categories-of-changes-owner-2026-11-28). No GitHub Pro and no
+  Obsidian Sync for now.
+- **VALIDATED** — 2026-11-28 (owner): infrastructure must speed up NekoWoof, not delay it: minimal setup, tested,
+  then back to commercial priorities; improvements come from real missions.
+- **PROPOSED** — 2026-11-28: replace the Claude project docs by a short pointer to this repository (avoids stale
+  copies).
 - **VALIDATED** — 2026-11-28 (owner): phase order — artwork creation (phase 2) comes right after the decision
   register, to prepare the 7-day production; proxavollc.com stays under `08-legal/` for now.
 - **VALIDATED** — 2026-11-28 (owner): new repository `Miarbad404/nekowoof-brand`, one folder per business area, is

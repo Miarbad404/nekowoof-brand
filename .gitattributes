@@ -1,0 +1,13 @@
+# Same line endings on Windows and Mac: text files are stored with LF.
+* text=auto eol=lf
+# Binary files are never touched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

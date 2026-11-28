@@ -1,0 +1,29 @@
+# MEMORY — index
+
+Claude's durable memory for NekoWoof: lessons, preferences, pitfalls. Short index (under 150 lines); details live in
+the linked notes. State and next actions are **not** here: see [ROADMAP](../ROADMAP.md). Decisions: see
+[DECISIONS](../DECISIONS.md). Category A (synced directly).
+
+## Owner preferences
+- Speaks French; wants short answers, one concrete step at a time during installations, plain `.txt` files for long
+  reports. Prefers execution over new analyses (2026-11-28).
+- Validates by explicit words only; "ok" on a list means the list, not other open questions.
+- Owner merges every pull request himself.
+
+## How we work
+- Repository = Obsidian vault; official version = GitHub `main`. Categories A / B: see [CLAUDE.md](../../CLAUDE.md).
+- Procedures (Jobs) are notes in the vault; skills in `.claude/skills/` only trigger them: see the Jobs index in
+  [README](../../README.md#jobs).
+- Daily notes: [sessions/](../sessions/), template in [templates/daily-note.md](../templates/daily-note.md).
+
+## Pitfalls (verified)
+- GitHub Free private repo: no branch protection or rulesets ("Upgrade to GitHub Pro") — governance relies on
+  Claude's rules and the owner's habits (2026-11-28).
+- Cloud sessions: GitHub GraphQL is blocked; use `gh api` REST calls (2026-11-28).
+- Obsidian Git on mobile is unstable (author's warning): the phone works through Claude Code cloud (2026-11-28).
+- Status documents copied elsewhere go stale within minutes (ROADMAP after PR #3): compute state from Git/GitHub,
+  do not copy it (2026-11-28).
+- `autoMemoryDirectory` is accepted only in user/local settings with an absolute path; test before relying on it.
+
+## Lessons
+- (add here, one line each, with date and link to the note that explains it)

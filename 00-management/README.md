@@ -1,11 +1,14 @@
 # 00-management — Steering
 
-Status: **being filled** (see `00-management/ROADMAP.md`).
+← [Home](../README.md)
+
 Who decides: Owner decides; Claude keeps the documents up to date.
 
-## Planned content
-
-- `ROADMAP.md` — phases, next steps, who does what, status.
-- `DECISIONS.md` — decision register (VALIDATED / PROPOSED / PENDING / FUTURE / BLOCKED / COMPLETED).
-- `MIGRATION.md` — what comes from the old repository and where it goes.
-- `sessions/` — short dated notes of working sessions (what was done, what the owner must do).
+| Note | Content |
+|---|---|
+| [ROADMAP.md](ROADMAP.md) | Where we are, next actions, who does what |
+| [DECISIONS.md](DECISIONS.md) | Decision register by area (VALIDATED / PROPOSED / PENDING / FUTURE / BLOCKED / COMPLETED) |
+| [memory/MEMORY.md](memory/MEMORY.md) | Claude's durable memory: preferences, lessons, pitfalls |
+| [sessions/](sessions/) | Daily notes (index first, then details), one per working day worth keeping |
+| [templates/daily-note.md](templates/daily-note.md) | Template used by Obsidian's Daily notes and by `/nw-close` |
+| [MIGRATION.md](MIGRATION.md) | What came from the old repository and where it went |
